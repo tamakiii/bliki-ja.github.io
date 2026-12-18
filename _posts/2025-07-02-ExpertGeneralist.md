@@ -7,6 +7,7 @@ tags: [technical leadership, team organization, collaboration, article]
 <!-- _As computer systems get more sophisticated we've seen a growing trend to value deep specialists. But we've found that our most effective colleagues have a skill in spanning many specialties. We are thus starting to explicitly recognize this as a first-class skill of “Expert Generalist”. We can identify the key characteristics of people with this skill - and thus recruit and promote based on it. We have started to design workshops to train this skill, which is one we think becomes more valuable with arrival of LLMs and similar AI tools into our profession._ -->
 
 コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」という第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特徴は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる。私たちはこのスキルを鍛えるワークショップの設計にも取りかかった。LLMをはじめとするAIツールがこの職業に入ってきたことで、このスキルの価値はさらに高まると私たちは考えている。
+{: style="font-style: italic; color: #666;"}
 
 <!-- 02 July 2025 -->
 
