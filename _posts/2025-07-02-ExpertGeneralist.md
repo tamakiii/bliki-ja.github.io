@@ -97,7 +97,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- An experienced Pythonista who understands the core patterns and practices of software development can be a productive member of a team building software in Java. Knowing how to handle snakes can be surprisingly handy. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/PythonInJavaShop.png" alt="" style="margin: 0 auto;">
 <figcaption>ソフトウェア開発の中核となるパターンと実践を理解している経験豊かなPython使いは、Javaでソフトウェアを作るチームでも生産的な一員になれる。蛇の扱い方を心得ていると、意外なところで役に立つものだ。</figcaption>
 </figure>
@@ -140,7 +140,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- Expert generalists are full of curiosity -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/curiosity.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>エキスパート・ジェネラリストは好奇心にあふれている</figcaption>
 </figure>
@@ -163,7 +163,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- We can never know every topic, so we collaborate with experts. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/Collaborate%20with%20Stones.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>私たちはあらゆる分野を知ることはできないので、専門家と協働する。</figcaption>
 </figure>
@@ -186,7 +186,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/curious-no-focus.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>焦点がなければ、際限のない好奇心は涙に終わるだけである。</figcaption>
 </figure>
@@ -205,7 +205,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- Novices entering a new field see a tangle of concepts, but Expert Generalists recognize patterns from elsewhere. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/untangle.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>新しい分野に入った初心者には、概念がもつれ合っているように見える。しかしエキスパート・ジェネラリストは、ほかで見たパターンをそこに見て取る。</figcaption>
 </figure>
@@ -258,7 +258,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/Platform%20Sympathy.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>抽象化は役に立つが、エキスパート・ジェネラリストは、使うプラットフォームの特性を直観的に感じ取ることで多くを得る</figcaption>
 </figure>
@@ -285,7 +285,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 <!-- How can we tell if a generalist is an **expert** generalist? -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/gen-or-egen.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>あるジェネラリストが<strong>エキスパート</strong>・ジェネラリストかどうかは、どうすれば分かるのか。</figcaption>
 </figure>
@@ -350,7 +350,7 @@ ITの潮流は、新たなビジネスの機会を開く画期的な発明をき
 
 <!-- Understanding of light and composition is valuable whatever tools we use for the portrait -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/FundamentalsRatherThanTools.png" alt="" style="margin: 0 auto;" width="300">
 <figcaption>肖像画にどんな道具を使うとしても、光と構図の理解には価値がある</figcaption>
 </figure>
@@ -457,7 +457,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- The wider experience of Expert Generalists enables them to provide new perspectives to specialists, helping them grow outside of their silo. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/perspectives.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>エキスパート・ジェネラリストは経験が広いので、スペシャリストに新しい視点をもたらし、スペシャリストがサイロの外で成長するのを助けられる。</figcaption>
 </figure>
@@ -512,7 +512,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- Expert Generalists are particularly valuable at working across the specialist skill boundaries, handling interactions and filling in gaps. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/get-done.png" alt="" style="margin: 0 auto;">
 <figcaption>エキスパート・ジェネラリストは、スペシャリストのスキルの境界をまたいで働き、やりとりをさばき、隙間を埋めることに特に力を発揮する。</figcaption>
 </figure>
@@ -531,7 +531,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- Those who are familiar with more tools, are better able to choose the right tool for the job. -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/right-tool.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>より多くのツールを知っている人ほど、仕事に合ったツールを選べる。</figcaption>
 </figure>
@@ -546,7 +546,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- An expert Generalist can spot patterns, connect the dots and have a perspective that the specialists might not. This insight often leads to a solution that might have stayed hidden -->
 
-<figure style="text-align: center; color: #555;">
+<figure style="text-align: center; color: #555; font-style: italic;">
 <img src="https://martinfowler.com/articles/expert-generalist/Connect%20Dots.png" alt="" style="margin: 0 auto;" width="300">
 <figcaption>エキスパート・ジェネラリストはパターンを見抜き、点と点を結び、スペシャリストが持たないかもしれない視点を持てる。この洞察が、隠れたままだったかもしれない解決策につながることが多い。</figcaption>
 </figure>
