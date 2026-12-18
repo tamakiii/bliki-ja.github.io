@@ -17,7 +17,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 [![Unmesh Joshiの写真](https://martinfowler.com/articles/patterns-of-distributed-systems/index/uj.jpg){: width="80"}](https://twitter.com/unmeshjoshi)
 
-[Unmesh Joshi](https://twitter.com/unmeshjoshi)
+[ウンメシュ・ジョシ（Unmesh Joshi）](https://twitter.com/unmeshjoshi)
 
 <!-- I am a software enthusiast who still feels a spark of joy every time my tests turn green. By day I run the unofficial Office of Developer Happiness—crafting code, diagrams, and deep dives that put open-source projects under a patterns microscope. Those close-up views surface hidden design lessons, adding a little extra happiness to every developer's day. -->
 
@@ -28,7 +28,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 [![Gitanjali Venkatramanの写真](https://martinfowler.com/articles/expert-generalist/gitanjali.jpg){: width="80"}](https://www.linkedin.com/in/gitanjalivenkatraman/)
 
-[Gitanjali Venkatraman](https://www.linkedin.com/in/gitanjalivenkatraman/)
+[ギタンジャリ・ヴェンカトラマン（Gitanjali Venkatraman）](https://www.linkedin.com/in/gitanjalivenkatraman/)
 
 <!-- I am a technologist and have done over a decade of software delivery with a focus on product definition. Software impacts people — and people develop different equations to software and tech with varying degrees of alienation or attachment. With pictures and words, I now want to make the world of software more approachable by exploring its back story and giving it a place in our present. -->
 
@@ -39,7 +39,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 [![Martin Fowlerの写真](https://martinfowler.com/mf.jpg){: width="80"}](https://martinfowler.com/)
 
-[Martin Fowler](https://martinfowler.com/)
+[マーチン・ファウラー（Martin Fowler）](https://martinfowler.com/)
 
 <!-- When I began in software in the 1980s I was dismissed as an “object guy” by database folks and as a “data modeler” by object folks. I've since been dismissed as a “patterns guy”, “agile guy”, “architecture guy”, “java guy”, “ruby guy”, and “anti-architect guy”. I'm now a past-it gray-beard surviving on drinking the intellectual blood of my younger colleagues. It's tasty. -->
 
