@@ -16,7 +16,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- [![Photo of Unmesh Joshi](https://martinfowler.com/articles/patterns-of-distributed-systems/index/uj.jpg)](https://twitter.com/unmeshjoshi) -->
 
-[![Unmesh Joshiの写真](https://martinfowler.com/articles/patterns-of-distributed-systems/index/uj.jpg)](https://twitter.com/unmeshjoshi)
+[![Unmesh Joshiの写真](https://martinfowler.com/articles/patterns-of-distributed-systems/index/uj.jpg){: width="80"}](https://twitter.com/unmeshjoshi)
 
 [Unmesh Joshi](https://twitter.com/unmeshjoshi)
 
@@ -26,7 +26,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- [![Photo of Gitanjali Venkatraman](https://martinfowler.com/articles/expert-generalist/gitanjali.jpg)](https://www.linkedin.com/in/gitanjalivenkatraman/) -->
 
-[![Gitanjali Venkatramanの写真](https://martinfowler.com/articles/expert-generalist/gitanjali.jpg)](https://www.linkedin.com/in/gitanjalivenkatraman/)
+[![Gitanjali Venkatramanの写真](https://martinfowler.com/articles/expert-generalist/gitanjali.jpg){: width="80"}](https://www.linkedin.com/in/gitanjalivenkatraman/)
 
 [Gitanjali Venkatraman](https://www.linkedin.com/in/gitanjalivenkatraman/)
 
@@ -36,7 +36,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- [![Photo of Martin Fowler](https://martinfowler.com/mf.jpg)](https://martinfowler.com/) -->
 
-[![Martin Fowlerの写真](https://martinfowler.com/mf.jpg)](https://martinfowler.com/)
+[![Martin Fowlerの写真](https://martinfowler.com/mf.jpg){: width="80"}](https://martinfowler.com/)
 
 [Martin Fowler](https://martinfowler.com/)
 
@@ -58,8 +58,19 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- TOC -->
 - [エキスパート・ジェネラリストの特性](#エキスパートジェネラリストの特性)
+    - [好奇心](#好奇心)
+    - [協働性](#協働性)
+    - [顧客志向](#顧客志向)
+    - [基礎知識の重視](#基礎知識の重視)
+    - [ジェネラリストとスペシャリストのスキルの組み合わせ](#ジェネラリストとスペシャリストのスキルの組み合わせ)
+    - [関連領域への共感](#関連領域への共感)
 - [エキスパート・ジェネラリストの評価](#エキスパートジェネラリストの評価)
+    - [採用](#採用)
+    - [キャリアの進展](#キャリアの進展)
 - [エキスパート・ジェネラリストの育成](#エキスパートジェネラリストの育成)
+    - [ツールから基礎へ](#ツールから基礎へ)
+    - [ワークショップの例：サイロを壊し、協力関係を築く](#ワークショップの例サイロを壊し協力関係を築く)
+    - [ワークショップの構成：ミニチュアを作る](#ワークショップの構成ミニチュアを作る)
 - [エキスパート・ジェネラリストにもスペシャリストは必要](#エキスパートジェネラリストにもスペシャリストは必要)
 - [LLM時代のエキスパート・ジェネラリスト](#llm時代のエキスパートジェネラリスト)
 - [組織がエキスパート・ジェネラリストを必要とする理由](#組織がエキスパートジェネラリストを必要とする理由)
@@ -122,7 +133,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 ### 好奇心
 
-![](https://martinfowler.com/articles/expert-generalist/curiosity.png)
+![](https://martinfowler.com/articles/expert-generalist/curiosity.png){: width="360"}
 
 <!-- Expert generalists are full of curiosity -->
 
@@ -144,7 +155,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 新しい分野について学ぶには、読んだり、動画を見たり、試作したりする必要があるかもしれない。しかし私たちが最大の助けだと考えるのは、もう1つの欠かせない特性、協働性である。賢明なエキスパート・ジェネラリストは、自分が出会うものの大半について、本当に学び尽くすことは決してできないと知っている。彼らのT型の脚は何本か伸びるだろうが、知らなければならないことすべてにわたるほどにはならないし、知りたいことすべてとなればなおさらである。新しい領域で成果を上げるには、そうした深いスキルを実際に持つ人たちと一緒に働くことが欠かせない。
 
-![](https://martinfowler.com/articles/expert-generalist/Collaborate%20with%20Stones.png)
+![](https://martinfowler.com/articles/expert-generalist/Collaborate%20with%20Stones.png){: width="360"}
 
 <!-- We can never know every topic, so we collaborate with experts. -->
 
@@ -166,7 +177,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 ### 顧客志向
 
-![](https://martinfowler.com/articles/expert-generalist/curious-no-focus.png)
+![](https://martinfowler.com/articles/expert-generalist/curious-no-focus.png){: width="360"}
 
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
@@ -184,7 +195,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 ### 基礎知識の重視
 
-![](https://martinfowler.com/articles/expert-generalist/untangle.png)
+![](https://martinfowler.com/articles/expert-generalist/untangle.png){: width="360"}
 
 <!-- Novices entering a new field see a tangle of concepts, but Expert Generalists recognize patterns from elsewhere. -->
 
@@ -234,7 +245,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は、自分が運転する車のエンジニアではなかったものの、[車がどう動くのか](https://www.carandclassic.com/magazine/mechanical-sympathy-understanding-our-classics/)、ドライバーがしようとすることに車がどう反応するのかについての感覚はやはり必要だったと語り、その感覚を「メカニカル・シンパシー」と呼んだ。Martin Thompsonは、コンピュータのハードウェアがどう動くかについて同じような知識を持つことが、高性能なソフトウェアを書くうえで欠かせないと論じて、[この概念をソフトウェアに持ち込んだ](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html)。
 
-![](https://martinfowler.com/articles/expert-generalist/Platform%20Sympathy.png)
+![](https://martinfowler.com/articles/expert-generalist/Platform%20Sympathy.png){: width="360"}
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
@@ -260,7 +271,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 ### 採用
 
-![](https://martinfowler.com/articles/expert-generalist/gen-or-egen.png)
+![](https://martinfowler.com/articles/expert-generalist/gen-or-egen.png){: width="360"}
 
 <!-- How can we tell if a generalist is an **expert** generalist? -->
 
@@ -324,7 +335,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 ITの潮流は、新たなビジネスの機会を開く画期的な発明をきっかけに起こる。製品の提供者やツールベンダーはすばやく製品を作り、業界の関心は、その下にある技術の潮流よりもツールやフレームワークの専門知識に移りがちである。たとえば1990年代、グラフィカルユーザーインターフェースを持つ2層アーキテクチャが流行したとき、本質的なスキルはオブジェクト指向プログラミングと、その反復的で協働的な設計を身につけることだった。ところが注目のほとんどは、Rational Roseのようなツール、C++というプログラミング言語、Microsoft Foundation Classesのようなフレームワークに集まった。Webが登場したときには、Webのアーキテクチャと地球規模のキャッシュを理解することが決定的に重要だったが、初期の熱狂はJ2EEのような技術に引き寄せられた。複雑なマイクロサービスベースのアーキテクチャ、ビッグデータ技術、膨大なDevOpsのツールチェーンを抱える今日のクラウドの時代には、分散システムという基礎となる分野がしばしば見過ごされ、特定のツールの認定資格が幅をきかせている。
 
-![](https://martinfowler.com/articles/expert-generalist/FundamentalsRatherThanTools.png)
+![](https://martinfowler.com/articles/expert-generalist/FundamentalsRatherThanTools.png){: width="300"}
 
 <!-- Understanding of light and composition is valuable whatever tools we use for the portrait -->
 
@@ -354,7 +365,7 @@ ITの潮流は、新たなビジネスの機会を開く画期的な発明をき
 
 これについて考えるきっかけになるよう、そうしたワークショップの詳細を紹介する。開発者を対象に、アプリケーション開発、データエンジニアリング、DevOpsをつなぐことを狙ったものである。このワークショップはこれらの仕事を分散システムというレンズを通して見ることで、共通の構成要素へと注意を移し、チームをまたぐ共通言語を確立する。この例は開発者中心だが、同じ原則は、分野を越えた洞察から益を得るどんな役割にも、同じくらい効果的に応用できると私たちは考えている。
 
-![](https://martinfowler.com/articles/expert-generalist/dist-workshop.png)
+![](https://martinfowler.com/articles/expert-generalist/dist-workshop.png){: width="400"}
 
 <!-- As we saw earlier, each discipline—Application Development, Data Engineering, and DevOps—faces the same distributed-systems realities, yet we still lack a shared language. The key challenges of these systems are the same. They must replicate state, tolerate partial failures, and still offer consistency guarantees to end users. A catalogue of patterns around the implementation of partitioning, replication, consistency, and consensus—that lets every team talk about the fundamentals without tool-specific jargon is a good start. One workshop will not turn people into expert generalists, but it does give them a head-start and a clear window into the challenges their peers tackle every day. That visibility lowers the barrier to cross-discipline tasks and deepens everyone's understanding of the products and platforms they use. -->
 
@@ -408,7 +419,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 ## エキスパート・ジェネラリストにもスペシャリストは必要
 
-![](https://martinfowler.com/articles/expert-generalist/still-need-specialists.png)
+![](https://martinfowler.com/articles/expert-generalist/still-need-specialists.png){: width="300"}
 
 <!-- While we've spent this article praising the Expert Generalist, we simultaneously do not deny the value of specialist knowledge. Even the most skilled Expert Generalist may have to spend valuable time figuring out the details of how to do something with a new platform. Their knowledge of common patterns helps them know what to look for, their skill helps them research faster, but it's still longer than what a specialist already knows. Furthermore an Expert Generalist may miss a vital technique that's particular to a domain, essentially because the Expert Generalist doesn't know what they don't know - a trap a specialist is far less likely to fall into. In our experience, a team of Expert Generalists without specialist knowledge of the core technology of their work will still get the job done, but will be significantly slower than a team with specialist skills on board. -->
 
@@ -426,7 +437,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 私たちは、そうしたスペシャリストがチームにフルタイムでいることが重要だと考えている。その価値の多くは、質問や問題が出てきたそのときに応じられることから生まれる。この状況で注視すべき重要なコストは[遅延コスト（Cost of Delay）](https://en.wikipedia.org/wiki/Cost_of_delay)である。質問を解決する速さのほうが、スペシャリストの稼働率よりはるかに重要である。だから、手が空く時間があるとしても、フルタイムのスペシャリストを置く価値はある。[^2]
 
-![](https://martinfowler.com/articles/expert-generalist/perspectives.png)
+![](https://martinfowler.com/articles/expert-generalist/perspectives.png){: width="360"}
 
 <!-- The wider experience of Expert Generalists enables them to provide new perspectives to specialists, helping them grow outside of their silo. -->
 
@@ -448,7 +459,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 ## LLM時代のエキスパート・ジェネラリスト
 
-![](https://martinfowler.com/articles/expert-generalist/eg-with-llms.png)
+![](https://martinfowler.com/articles/expert-generalist/eg-with-llms.png){: width="300"}
 
 <!-- Large Language Models and tools based on LLMs are growing in prominence. We've observed that Expert Generalist capabilities are considerably more valuable with these LLMs. The relationship between Expert Generalists and LLMs is often similar to that between Expert Generalists and specialists in a team. Similarly to a specialist, an LLM can rapidly answer questions that an Expert Generalist will have when working in a new domain. This significantly lowers the barrier for exploring completely new and unfamiliar tools, offering a quick way to get started. -->
 
@@ -496,7 +507,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 職能の境界を越えて動くエキスパート・ジェネラリストがいると、職能グループのあいだの知識の移転も増え、誰もが関連領域への共感を深める。この仕組みは、スペシャリストが自らエキスパート・ジェネラリストのスキルを探ることも促す。
 
-![](https://martinfowler.com/articles/expert-generalist/right-tool.png)
+![](https://martinfowler.com/articles/expert-generalist/right-tool.png){: width="360"}
 
 <!-- Those who are familiar with more tools, are better able to choose the right tool for the job. -->
 
@@ -510,7 +521,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 エキスパート・ジェネラリストが培う広い視野は、自然と彼らをリーダーの役割へと導く。専門分野を越えることで、コミュニケーションのスキル、特に、異なる分野の人どうしに互いの分野を説明するスキルが育つ。協働すれば、組織じゅうの鍵となる人々との関係が自然に育つ。顧客志向と物事をやり遂げる力は、ビジネスのリーダーからの信頼を築く。エキスパート・ジェネラリストを意図して育てる手を打つ組織は、必ずしも管理職の道に押し込まなくても、戦略的な視点を持つ技術者を育てるという成果を得られる。
 
-![](https://martinfowler.com/articles/expert-generalist/Connect%20Dots.png)
+![](https://martinfowler.com/articles/expert-generalist/Connect%20Dots.png){: width="300"}
 
 <!-- An expert Generalist can spot patterns, connect the dots and have a perspective that the specialists might not. This insight often leads to a solution that might have stayed hidden -->
 
@@ -566,7 +577,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 ---
 
-![](https://martinfowler.com/articles/expert-generalist/GitanjaliInCartoonForm.png)
+![](https://martinfowler.com/articles/expert-generalist/GitanjaliInCartoonForm.png){: width="150"}
 
 <!-- If you've enjoyed Gitanjali's illustrations for this article, you should check out her illustrated guides. They are written for impressionable 15 year-olds to convince them that technology isn't awful. (You're allowed to enjoy them if you're over 15 too.) -->
 
