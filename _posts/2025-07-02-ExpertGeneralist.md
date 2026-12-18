@@ -21,7 +21,8 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- I am a software enthusiast who still feels a spark of joy every time my tests turn green. By day I run the unofficial Office of Developer Happiness—crafting code, diagrams, and deep dives that put open-source projects under a patterns microscope. Those close-up views surface hidden design lessons, adding a little extra happiness to every developer's day. -->
 
-私はソフトウェアが好きで、テストが緑に変わるたびに今でも小さな喜びを感じる。本業では、非公式の「開発者幸福推進室」を運営している。オープンソースのプロジェクトをパターンという顕微鏡の下に置き、コードや図や掘り下げた解説を作っている。そうして間近に見ると、隠れた設計上の教訓が浮かび上がり、開発者の毎日に少しだけ幸せを足してくれる。
+ソフトウェアが好きで、テストが緑に変わるたびに今でも小さな喜びを感じる。本業では、非公式の「開発者幸福推進室」を運営している。オープンソースのプロジェクトをパターンという顕微鏡の下に置き、コードや図や掘り下げた解説を作っている。そうして間近に見ると、隠れた設計上の教訓が浮かび上がり、開発者の毎日に少しだけ幸せを足してくれる。
+{: style="font-size: 90%;"}
 
 <!-- [![Photo of Gitanjali Venkatraman](https://martinfowler.com/articles/expert-generalist/gitanjali.jpg)](https://www.linkedin.com/in/gitanjalivenkatraman/) -->
 
@@ -31,7 +32,8 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- I am a technologist and have done over a decade of software delivery with a focus on product definition. Software impacts people — and people develop different equations to software and tech with varying degrees of alienation or attachment. With pictures and words, I now want to make the world of software more approachable by exploring its back story and giving it a place in our present. -->
 
-私は技術者で、製品の定義を中心に、ソフトウェアを作って届ける仕事に10年以上携わってきた。ソフトウェアは人に影響を与える。そして人は、ソフトウェアや技術に対して、疎外感から愛着までさまざまな度合いで、それぞれ異なる関係を結ぶ。いま私は、絵と言葉でソフトウェアの来歴を探り、それを私たちの現在の中に位置づけることで、ソフトウェアの世界をもっと身近なものにしたいと考えている。
+技術者として、製品の定義を中心に、ソフトウェアを作って届ける仕事に10年以上携わってきた。ソフトウェアは人に影響を与える。そして人は、ソフトウェアや技術に対して、疎外感から愛着までさまざまな度合いで、それぞれ異なる関係を結ぶ。いまは、絵と言葉でソフトウェアの来歴を探り、それを私たちの現在の中に位置づけることで、ソフトウェアの世界をもっと身近なものにしたいと考えている。
+{: style="font-size: 90%;"}
 
 <!-- [![Photo of Martin Fowler](https://martinfowler.com/mf.jpg)](https://martinfowler.com/) -->
 
@@ -41,7 +43,8 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- When I began in software in the 1980s I was dismissed as an “object guy” by database folks and as a “data modeler” by object folks. I've since been dismissed as a “patterns guy”, “agile guy”, “architecture guy”, “java guy”, “ruby guy”, and “anti-architect guy”. I'm now a past-it gray-beard surviving on drinking the intellectual blood of my younger colleagues. It's tasty. -->
 
-1980年代にソフトウェアの仕事を始めたとき、私はデータベースの人たちからは「オブジェクト屋」として、オブジェクトの人たちからは「データモデラー」として片づけられた。それ以来、「パターン屋」「アジャイル屋」「アーキテクチャ屋」「Java屋」「Ruby屋」「反アーキテクト屋」として片づけられてきた。今では盛りを過ぎた白髭の年寄りで、若い同僚たちの知的な生き血をすすって生き延びている。これがなかなか美味い。
+1980年代にソフトウェアの仕事を始めたころは、データベースの人たちからは「オブジェクト屋」として、オブジェクトの人たちからは「データモデラー」として片づけられた。それ以来、「パターン屋」「アジャイル屋」「アーキテクチャ屋」「Java屋」「Ruby屋」「反アーキテクト屋」として片づけられてきた。今では盛りを過ぎた白髭の年寄りで、若い同僚たちの知的な生き血をすすって生き延びている。これがなかなか美味い。
+{: style="font-size: 90%;"}
 
 <!-- [technical leadership](https://martinfowler.com/tags/technical%20leadership.html) -->
 
