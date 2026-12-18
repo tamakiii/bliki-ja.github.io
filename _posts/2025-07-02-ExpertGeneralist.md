@@ -6,7 +6,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- _As computer systems get more sophisticated we've seen a growing trend to value deep specialists. But we've found that our most effective colleagues have a skill in spanning many specialties. We are thus starting to explicitly recognize this as a first-class skill of “Expert Generalist”. We can identify the key characteristics of people with this skill - and thus recruit and promote based on it. We have started to design workshops to train this skill, which is one we think becomes more valuable with arrival of LLMs and similar AI tools into our profession._ -->
 
-コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」という第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特徴は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる。このスキルを鍛えるワークショップの設計にも取りかかった。LLMをはじめとするAIツールがこの職業に入ってきたことで、このスキルの価値はさらに高まると私たちは考えている。
+コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」という第一級のスキルとして明示的に認め始めている。このスキルを持つ人の主な特徴は見分けることができ、したがってそれに基づいて採用や昇進を決めることもできる。このスキルを鍛えるワークショップの設計にも取りかかった。LLMをはじめとするAIツールがこの職業に入ってきたことで、このスキルの価値はさらに高まると私たちは考えている。<sup id="tnref1"><a href="#tn1">訳注1</a></sup>
 {: style="font-style: italic; color: #666;"}
 
 <!-- 02 July 2025 -->
@@ -182,7 +182,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
 
-この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref1"><a href="#tn1">訳注1</a></sup>だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
+この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref2"><a href="#tn2">訳注2</a></sup>だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
 
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
@@ -254,7 +254,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
-メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある<sup id="tnref2"><a href="#tn2">訳注2</a></sup>。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
+メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある<sup id="tnref3"><a href="#tn3">訳注3</a></sup>。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
@@ -310,7 +310,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- **Example · Process-control engineer** We once met an engineer whose entire résumé was industrial PLC work—no general-purpose language, no web, no cloud. Yet his record of diagnosing control-system failures and the questions he asked during the interview showed exceptional learning agility. Hired for those qualities, he grew into a respected technical leader and later a product owner. Rejecting him for not knowing “our” tools would have been a costly miss. -->
 
-**例：プロセス制御のエンジニア** 以前に会ったあるエンジニアは、経歴がすべて産業用PLC<sup id="tnref3"><a href="#tn3">訳注3</a></sup>の仕事だった。汎用言語も、Webも、クラウドも経験がなかった。それでも、制御システムの故障を診断してきた実績と、面接中にした質問から、並外れた学習の機敏さがうかがえた。その資質を買って採用したところ、彼は尊敬される技術リーダーに育ち、のちにはプロダクトオーナーになった。「私たちの」ツールを知らないという理由で不採用にしていたら、高くつく取りこぼしになっていただろう。
+**例：プロセス制御のエンジニア** 以前に会ったあるエンジニアは、経歴がすべて産業用PLC<sup id="tnref4"><a href="#tn4">訳注4</a></sup>の仕事だった。汎用言語も、Webも、クラウドも経験がなかった。それでも、制御システムの故障を診断してきた実績と、面接中にした質問から、並外れた学習の機敏さがうかがえた。その資質を買って採用したところ、彼は尊敬される技術リーダーに育ち、のちにはプロダクトオーナーになった。「私たちの」ツールを知らないという理由で不採用にしていたら、高くつく取りこぼしになっていただろう。
 
 <!-- ### Career progression -->
 
@@ -624,14 +624,15 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- 2: This also indicates how to tell if you don't have enough specialists on a team: measure how long it takes to answer questions. This follows [Reinertsen's advice](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20) to monitor queue sizes. -->
 
-[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref4"><a href="#tn4">訳注4</a></sup>に沿ったものである。
+[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref5"><a href="#tn5">訳注5</a></sup>に沿ったものである。
 
 ## 訳注
 
-1. <span id="tn1"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。 <a href="#tnref1">↩︎</a>
-2. <span id="tn2"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。 <a href="#tnref2">↩︎</a>
-3. <span id="tn3"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref3">↩︎</a>
-4. <span id="tn4"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、日本語版は見当たらない。 <a href="#tnref4">↩︎</a>
+1. <span id="tn1"></span>記事の公開から8日後の2025年7月10日に、ウンメシュ・ジョシとマーチン・ファウラーが、Thoughtworks Technology Podcastの回「[Why the tech industry needs Expert Generalists](https://www.thoughtworks.com/insights/podcasts/technology-podcasts/why-tech-industry-expert-generalists)」（英語、約43分）でこの記事について話している。 <a href="#tnref1">↩︎</a>
+2. <span id="tn2"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。 <a href="#tnref2">↩︎</a>
+3. <span id="tn3"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。マーチン・ファウラーは[訳注1](#tn1)のポッドキャストで、境界を越えるものを扱うときは境界の向こう側を少しのぞき、何が起きているかの感覚をつかむよう勧め、それを関連領域への共感を育てることだと言っている。 <a href="#tnref3">↩︎</a>
+4. <span id="tn4"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref4">↩︎</a>
+5. <span id="tn5"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、日本語版は見当たらない。 <a href="#tnref5">↩︎</a>
 
 <!-- ## Acknowledgements -->
 
