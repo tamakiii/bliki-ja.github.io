@@ -182,7 +182,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
 
-この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)[^badass]だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
+この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref1"><a href="#tn1">訳注1</a></sup>だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
 
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
@@ -254,7 +254,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
-メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある[^sympathy]。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
+メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある<sup id="tnref2"><a href="#tn2">訳注2</a></sup>。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
@@ -310,7 +310,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- **Example · Process-control engineer** We once met an engineer whose entire résumé was industrial PLC work—no general-purpose language, no web, no cloud. Yet his record of diagnosing control-system failures and the questions he asked during the interview showed exceptional learning agility. Hired for those qualities, he grew into a respected technical leader and later a product owner. Rejecting him for not knowing “our” tools would have been a costly miss. -->
 
-**例：プロセス制御のエンジニア** 以前に会ったあるエンジニアは、経歴がすべて産業用PLC[^plc]の仕事だった。汎用言語も、Webも、クラウドも経験がなかった。それでも、制御システムの故障を診断してきた実績と、面接中にした質問から、並外れた学習の機敏さがうかがえた。その資質を買って採用したところ、彼は尊敬される技術リーダーに育ち、のちにはプロダクトオーナーになった。「私たちの」ツールを知らないという理由で不採用にしていたら、高くつく取りこぼしになっていただろう。
+**例：プロセス制御のエンジニア** 以前に会ったあるエンジニアは、経歴がすべて産業用PLC<sup id="tnref3"><a href="#tn3">訳注3</a></sup>の仕事だった。汎用言語も、Webも、クラウドも経験がなかった。それでも、制御システムの故障を診断してきた実績と、面接中にした質問から、並外れた学習の機敏さがうかがえた。その資質を買って採用したところ、彼は尊敬される技術リーダーに育ち、のちにはプロダクトオーナーになった。「私たちの」ツールを知らないという理由で不採用にしていたら、高くつく取りこぼしになっていただろう。
 
 <!-- ### Career progression -->
 
@@ -626,12 +626,11 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 [^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)に沿ったものである。
 
-[^badass]: 訳注：リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。
+## 訳注
 
-[^sympathy]: 訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。
-
-[^plc]: 訳注：プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。
-
+1. <span id="tn1"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。 <a href="#tnref1">↩︎</a>
+2. <span id="tn2"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。 <a href="#tnref2">↩︎</a>
+3. <span id="tn3"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref3">↩︎</a>
 
 <!-- ## Acknowledgements -->
 
