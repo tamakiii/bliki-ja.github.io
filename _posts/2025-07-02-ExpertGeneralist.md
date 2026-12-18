@@ -664,6 +664,6 @@ Chris Fordは、組織にエキスパート・ジェネラリストが必要な�
 
 1. <span id="tn1"></span>記事の公開から8日後の2025年7月10日に、ウンメシュ・ジョシとマーチン・ファウラーが、Thoughtworks Technology Podcastの回「[Why the tech industry needs Expert Generalists](https://www.thoughtworks.com/insights/podcasts/technology-podcasts/why-tech-industry-expert-generalists)」（英語、約43分）でこの記事について話している。 <a href="#tnref1">↩︎</a>
 2. <span id="tn2"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。 <a href="#tnref2">↩︎</a>
-3. <span id="tn3"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。 <a href="#tnref3">↩︎</a>
+3. <span id="tn3"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。マーチン・ファウラーは[訳注1](#tn1)のポッドキャストで、境界を越えるものを扱うときは境界の向こう側を少しのぞき、何が起きているかの感覚をつかむよう勧め、それを関連領域への共感を育てることだと言っている。 <a href="#tnref3">↩︎</a>
 4. <span id="tn4"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref4">↩︎</a>
 5. <span id="tn5"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、日本語版は見当たらない。 <a href="#tnref5">↩︎</a>
