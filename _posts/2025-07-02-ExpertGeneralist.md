@@ -57,10 +57,10 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 [協働](https://martinfowler.com/tags/collaboration.html)
 
 <!-- TOC -->
-- [エキスパート・ジェネラリストの特徴](#エキスパートジェネラリストの特徴)
+- [エキスパート・ジェネラリストの特性](#エキスパートジェネラリストの特性)
 - [エキスパート・ジェネラリストの評価](#エキスパートジェネラリストの評価)
 - [エキスパート・ジェネラリストの育成](#エキスパートジェネラリストの育成)
-- [エキスパート・ジェネラリストに今も必要なスペシャリスト](#エキスパートジェネラリストに今も必要なスペシャリスト)
+- [エキスパート・ジェネラリストにもスペシャリストは必要](#エキスパートジェネラリストにもスペシャリストは必要)
 - [LLM時代のエキスパート・ジェネラリスト](#llm時代のエキスパートジェネラリスト)
 - [組織がエキスパート・ジェネラリストを必要とする理由](#組織がエキスパートジェネラリストを必要とする理由)
 - [まとめ](#まとめ)
@@ -78,7 +78,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- We've always felt that such desires are wrong-headed. The characteristics that we've observed separating effective software developers from the chaff aren't things that depend on the specifics of tooling. We rather appreciate such things as: the knowledge of core concepts and patterns of programming, a knack for decomposing complex work-items into small, testable pieces, and the ability to collaborate with both other programmers and those who will benefit from the software. -->
 
-私たちはずっと、こうした望みは見当違いだと感じてきた。私たちが見てきた限り、有能なソフトウェア開発者とそうでない者とを分ける特徴は、ツールの細部に左右されるものではない。私たちがむしろ高く評価するのは、プログラミングの中核となる概念とパターンの知識、複雑な作業項目を小さくテストできる単位に分解するこつ、そして他のプログラマーとも、そのソフトウェアの恩恵を受ける人たちとも協働できる力といったものである。
+私たちはずっと、こうした望みは見当違いだと感じてきた。私たちが見てきた限り、有能なソフトウェア開発者とそうでない者とを分ける特徴は、ツールの細部に左右されるものではない。私たちがむしろ高く評価するのは、プログラミングの中核となる概念とパターンの知識、複雑な作業項目をテストできる小さな単位に分解するこつ、そして他のプログラマーとも、そのソフトウェアの恩恵を受ける人たちとも協働できる力といったものである。
 
 <!-- Throw such a Python programmer into a Java team, and we'd expect them to prosper. Sure they would ask a lot of questions about the new language and libraries, we'd hear a lot of “how do you do this here?” But such questions are quickly answered, and the impediments of Java-ignorance soon wither away. -->
 
@@ -108,11 +108,11 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- We've long noticed that not just anyone succeeds as an Expert Generalist, but once we understand the traits that are key for such Expert Generalists, organizations can shape learning programs, hiring filters, and career paths that deliberately develop them. Indeed our hiring and career progression at Thoughtworks has been cultivating this skill for over two decades, but doing so informally. We think the industry needs to change gears, and treat Expert Generalist as a first-class skill in its own right: something we name, assess, and train for. (But beware, we find many Expert Generalists, including at least one author of this article, cringe at the word “expert”.) -->
 
-私たちは以前から、誰もがエキスパート・ジェネラリストとして成功するわけではないことに気づいていた。しかし、エキスパート・ジェネラリストにとって鍵となる特性をいったん理解すれば、組織はそうした人を意図して育てる学習プログラム、採用の選考基準、キャリアパスを形づくることができる。実際、Thoughtworksの採用とキャリアの進め方は20年以上にわたってこのスキルを育ててきたが、それは非公式なやり方だった。業界はやり方を切り替え、エキスパート・ジェネラリストをそれ自体として第一級のスキル、つまり名前を付け、評価し、鍛える対象として扱う必要があると私たちは考える。（ただし注意してほしい。この記事の著者の少なくとも1人を含め、多くのエキスパート・ジェネラリストは「エキスパート」という言葉にむずがゆさを覚える。）
+私たちは以前から、誰もがエキスパート・ジェネラリストとして成功するわけではないことに気づいていた。しかし、エキスパート・ジェネラリストにとって鍵となる特性をいったん理解すれば、組織はそうした人を意図して育てる学習プログラム、採用の選考基準、キャリアパスを形づくることができる。実際、Thoughtworksでの採用とキャリアの進展は20年以上にわたってこのスキルを育ててきたが、それは非公式なやり方だった。業界はやり方を切り替え、エキスパート・ジェネラリストをそれ自体として第一級のスキル、つまり名前を付け、評価し、鍛える対象として扱う必要があると私たちは考える。（ただし注意してほしい。この記事の著者の少なくとも1人を含め、多くのエキスパート・ジェネラリストは「エキスパート」という言葉にむずがゆさを覚える。）
 
 <!-- ## The Characteristics of an Expert Generalist -->
 
-## エキスパート・ジェネラリストの特徴
+## エキスパート・ジェネラリストの特性
 
 <!-- When we've observed Expert Generalists, there are certain attributes that stand out. -->
 
@@ -130,7 +130,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- Expert Generalists display a lot of curiosity. When confronted with a new technology or domain, their default reaction is to want to discover more about it, to see how it can be used effectively. They are quite happy to spend time just exploring the new topic area, building up some familiarity before using it in action. For most, learning new topics is a pleasure in itself, whether or not it's immediately applicable to their work. -->
 
-エキスパート・ジェネラリストは強い好奇心を示す。新しい技術や領域に出会ったとき、彼らがまず示す反応は、それについてもっと知り、どうすれば効果的に使えるかを確かめたいというものである。実際に使う前に、新しい分野をただ探索して慣れておくことに時間を使うのを、彼らはまったく苦にしない。多くの人にとって、新しいことを学ぶのはそれ自体が楽しみであり、すぐに仕事に役立つかどうかは関係がない。
+エキスパート・ジェネラリストは強い好奇心を示す。新しい技術や領域に出会ったとき、彼らがまず示す反応は、それについてもっと知り、どうすれば効果的に使えるかを確かめたいというものである。実際に使う前に、新しい分野をただ探索して慣れておくことに時間を使うのを、彼らはまったく苦にしない。彼らの多くにとって、新しいことを学ぶのはそれ自体が楽しみであり、すぐに仕事に役立つかどうかは関係がない。
 
 <!-- This characteristic is noticeable when Expert Generalists get an answer to a question. Rather than just typing in some code from Stack Overflow, an Expert Generalist's curiosity usually motivates them to ensure they understand the answer, taking the opportunity to expand their knowledge, and check that the answer they got is appropriate. It's also present when asking a question. There is an art to asking questions that elicit deeper answers without leading the witness. -->
 
@@ -174,7 +174,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
 
-この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者の目的は、顧客が自分の仕事で[「最強（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、Kathy Sierraの考え方を私たちは支持している。
+この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「最強（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、Kathy Sierraの考え方を私たちは支持している。
 
 <!-- Customer-focus is the necessary lens to focus curiosity. Expert generalists prioritize their attention on the things that will help them help their users to excel. This encourages learning about what their customers do, and how they can improve their work. It focuses attention on technologies that contribute to building those things. Customer-focus energizes collaboration, encouraging the exchange of information between customer and technologist, and allowing the Expert Generalist to coordinate other technologists towards enabling the customers' excellence. -->
 
@@ -204,13 +204,13 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- We mentioned before that a common name for this skills profile is that of the “T-shaped” person, implying a blend of specialist and generalist skills. While the T-shape moniker did catch on, it comes with a major problem in the metaphor, we don't find such folks have only a single deeper skill. They usually have a few, of varying depth. We're not the only people to identify this problem, and there have been several other names proposed to describe this skill-set, although the alternatives all have their own problems. 1 -->
 
-先に述べたように、このスキルの組み合わせには「T型」人材という呼び名がよく使われ、スペシャリストとジェネラリストのスキルを兼ね備えていることを含意している。T型という呼び名は確かに広まったが、その比喩には大きな問題がある。私たちの見る限り、そうした人が深いスキルを1つしか持っていないことはない。たいていは深さの異なるものをいくつか持っている。この問題を指摘したのは私たちだけではなく、このスキルの組み合わせを表す名前はほかにもいくつか提案されてきた。ただし、どの代案にもそれぞれ問題がある。[^1]
+先に述べたように、このスキル構成には「T型」人材という呼び名がよく使われ、スペシャリストとジェネラリストのスキルを兼ね備えていることを含意している。T型という呼び名は確かに広まったが、その比喩には大きな問題がある。私たちの見る限り、そうした人が深いスキルを1つしか持っていないことはない。たいていは深さの異なるものをいくつか持っている。この問題を指摘したのは私たちだけではなく、このスキル構成を表す名前はほかにもいくつか提案されてきた。ただし、どの代案にもそれぞれ問題がある。[^1]
 
 ![](https://martinfowler.com/articles/expert-generalist/t-shape.png)
 
 <!-- The vertical stroke of a skill set represents broader, long-lasting domains, not specific tools or frameworks. An expert generalist therefore pursues depth in distributed-data systems—partitioning and replication strategies, fault-tolerance mechanisms, consistency models, and consensus algorithms—instead of mastering only Databricks notebooks. In the cloud, they focus on cloud-native architecture: auto-scaling heuristics, multi-region fail-over etc rather than focusing on AWS-specific configuration syntax. On the front end, they study browser-based UI architecture—rendering pipelines, state-reconciliation patterns, and accessibility primitives—instead of the latest React APIs. -->
 
-スキルの組み合わせの縦棒が表すのは、特定のツールやフレームワークではなく、より広く長く通用する領域である。したがってエキスパート・ジェネラリストは、Databricksのノートブックだけを極めるのではなく、分散データシステムの深さを追求する。パーティショニングとレプリケーションの戦略、耐障害性の仕組み、一貫性モデル、合意アルゴリズムといったものである。クラウドでは、AWS固有の設定の構文に注力するのではなく、オートスケーリングの経験則やマルチリージョンのフェイルオーバーといった、クラウドネイティブなアーキテクチャに焦点を当てる。フロントエンドでは、最新のReactのAPIではなく、描画パイプライン、状態の突き合わせのパターン、アクセシビリティの基本要素といった、ブラウザベースのUIアーキテクチャを学ぶ。
+スキル構成のTの縦棒が表すのは、特定のツールやフレームワークではなく、より広く長く通用する領域である。したがってエキスパート・ジェネラリストは、Databricksのノートブックだけを極めるのではなく、分散データシステムの深さを追求する。パーティショニングとレプリケーションの戦略、耐障害性の仕組み、一貫性モデル、合意アルゴリズムといったものである。クラウドでは、AWS固有の設定の構文に注力するのではなく、オートスケーリングの経験則やマルチリージョンのフェイルオーバーといった、クラウドネイティブなアーキテクチャに焦点を当てる。フロントエンドでは、最新のReactのAPIではなく、描画パイプライン、状態の突き合わせのパターン、アクセシビリティの基本要素といった、ブラウザベースのUIアーキテクチャを学ぶ。
 
 <!-- ### Sympathy for Related Domains -->
 
@@ -242,7 +242,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
-私たちは、メカニカル・シンパシーという考え方はソフトウェアにおいてもっと広い意味を持つと考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある（訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。メカニカル・シンパシーのシンパシーと同じ語である）。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のある利用の流れのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
+私たちは、メカニカル・シンパシーという考え方はソフトウェアにおいてもっと広い意味を持つと考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある（訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す）。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- This also shows itself with new teams. When joining a new team, expert generalists tend to listen to the established ways that a team works, introducing different approaches thoughtfully. Even when coming in as leaders, they don't default to tearing up existing workflows in favor of those more familiar to them. Their curiosity extends to understanding why different people work in different ways, trying out unfamiliar working styles, then incorporating their experience to develop practices to improve from the current state. -->
 
@@ -254,7 +254,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 <!-- We have two crucial checkpoints for spotting —and then nurturing —expert generalists: the hiring interview and ongoing career progression. -->
 
-エキスパート・ジェネラリストを見つけ、さらに育てるうえで、決定的に重要な関門が2つある。採用面接と、その後のキャリアの進展である。
+エキスパート・ジェネラリストを見つけ、さらに育てるうえで、決定的に重要な節目が2つある。採用面接と、その後のキャリアの進展である。
 
 <!-- ### Hiring -->
 
@@ -281,7 +281,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 -->
 
 - 特に難しい状況に、どう取り組んだか。
-- いつ見慣れない領域に踏み込み、どうやって追いついたか。
+- 見慣れない領域に踏み込んだのはどんなときで、どうやって早く戦力になったか。
 - 自分の組織や専門分野の内外の人と、どう協働しているか。
 
 <!-- These stories reveal learning velocity, systems thinking, and people skills—the raw material of an expert generalist. -->
@@ -340,7 +340,7 @@ ITの潮流は、新たなビジネスの機会を開く画期的な発明をき
 
 <!-- In our experience, the good grasp of this common language of patterns and principles also strengthens the [product-service partnership](https://martinfowler.com/articles/product-service-partnerships.html). Today the relationship is often one-way: product teams ship features, service teams consume APIs. Product teams decide how to certify an engineer as an expert in a product and service teams aim to do those certifications. Cloud providers and tool vendors often demand a certain number of “certified professionals” before they will recognise a service provider as a competent partner. Yet our experience shows little correlation between [certifications and competence](https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html). The focus on fundamentals pays off when competence is most needed: an engineer versed in Raft can untangle a Kubernetes control-plane stall that might puzzle several certified admins, and a Delta Lake write anomaly can be resolved from first-principles reasoning about optimistic-concurrency control instead of searching vendor docs. Once developers across roles share the lingua franca of a system's internals, the partnership becomes bidirectional — both sides can diagnose, propose, and refine solutions together. Better yet, the engineers who have a good grasp of the fundamentals are able to partner well with multiple product and platform teams, without needing to have product specific training for each product -->
 
-私たちの経験では、パターンと原理というこの共通言語をよくつかんでいると、[製品とサービスの協力関係](https://martinfowler.com/articles/product-service-partnerships.html)も強まる。今日、その関係は一方通行であることが多い。製品チームは機能を出荷し、サービスチームはAPIを使う。製品チームは、エンジニアをその製品の専門家として認定する方法を決め、サービスチームはその認定を取ることを目指す。クラウドプロバイダーやツールベンダーは、サービス提供者を有能なパートナーと認める前に、一定数の「認定技術者」を求めることが多い。しかし私たちの経験では、[認定資格と能力](https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html)のあいだにはほとんど相関がない。基礎に重きを置くことは、能力が最も必要とされるときに報われる。Raftに通じたエンジニアは、認定を受けた管理者が何人いても首をひねるかもしれないKubernetesのコントロールプレーンの停止を解きほぐせる。Delta Lakeの書き込みの異常も、ベンダーのドキュメントを探し回るのではなく、楽観的並行性制御についての第一原理からの推論で解決できる。役割を越えて開発者たちがシステムの内部についての共通語を共有すれば、協力関係は双方向になり、双方が一緒に問題を診断し、解決策を提案し、磨き上げられる。さらによいことに、基礎をよくつかんでいるエンジニアは、製品ごとに製品固有の研修を受けなくても、複数の製品チームやプラットフォームチームとうまく協力できる。
+私たちの経験では、パターンと原理というこの共通言語をよくつかんでいると、[製品とサービスの協力関係](https://martinfowler.com/articles/product-service-partnerships.html)も強まる。今日、その関係は一方通行であることが多い。製品チームは機能を出荷し、サービスチームはAPIを使う。製品チームは、エンジニアをその製品の専門家として認定する方法を決め、サービスチームはその認定を取ることを目指す。クラウドプロバイダーやツールベンダーは、サービス提供者を有能なパートナーと認める前に、一定数の「認定技術者」を求めることが多い。しかし私たちの経験では、[認定資格と能力](https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html)のあいだにはほとんど相関がない。基礎に重きを置くことは、能力が最も必要とされるときに報われる。Raftに通じたエンジニアは、認定を受けた管理者が何人も首をひねりかねないKubernetesのコントロールプレーンの停止を解きほぐせる。Delta Lakeの書き込みの異常も、ベンダーのドキュメントを探し回るのではなく、楽観的並行性制御についての第一原理からの推論で解決できる。役割を越えて開発者たちがシステムの内部についての共通語を共有すれば、協力関係は双方向になり、双方が一緒に問題を診断し、解決策を提案し、磨き上げられる。さらによいことに、基礎をよくつかんでいるエンジニアは、製品ごとに製品固有の研修を受けなくても、複数の製品チームやプラットフォームチームとうまく協力できる。
 
 <!-- ### An Example Workshop: Breaking silos and building partnerships -->
 
@@ -358,7 +358,7 @@ ITの潮流は、新たなビジネスの機会を開く画期的な発明をき
 
 <!-- As we saw earlier, each discipline—Application Development, Data Engineering, and DevOps—faces the same distributed-systems realities, yet we still lack a shared language. The key challenges of these systems are the same. They must replicate state, tolerate partial failures, and still offer consistency guarantees to end users. A catalogue of patterns around the implementation of partitioning, replication, consistency, and consensus—that lets every team talk about the fundamentals without tool-specific jargon is a good start. One workshop will not turn people into expert generalists, but it does give them a head-start and a clear window into the challenges their peers tackle every day. That visibility lowers the barrier to cross-discipline tasks and deepens everyone's understanding of the products and platforms they use. -->
 
-先に見たように、アプリケーション開発、データエンジニアリング、DevOpsのどの分野も、同じ分散システムの現実に直面している。それなのに私たちには、いまだに共通の言語がない。これらのシステムの主要な課題は同じである。状態を複製し、部分的な障害に耐え、それでもエンドユーザーに一貫性の保証を提供しなければならない。パーティショニング、レプリケーション、一貫性、合意の実装にまつわるパターンのカタログがあれば、どのチームもツール固有の用語なしに基礎について話せるようになる。これはよい出発点である。1回のワークショップで人がエキスパート・ジェネラリストになるわけではない。しかしワークショップは良いスタートを切らせ、同僚たちが毎日取り組んでいる課題を見通す明確な窓になる。その見通しがあると、分野をまたぐ作業への障壁が下がり、誰もが自分の使う製品やプラットフォームへの理解を深められる。
+先に見たように、アプリケーション開発、データエンジニアリング、DevOpsのどの分野も、同じ分散システムの現実に直面している。それなのに私たちには、いまだに共通の言語がない。これらのシステムの主要な課題は同じである。状態を複製し、部分的な障害に耐え、それでもエンドユーザーに一貫性の保証を提供しなければならない。パーティショニング、レプリケーション、一貫性、合意の実装にまつわるパターンのカタログがあれば、どのチームもツール固有の用語なしに基礎について話せるようになる。これはよい出発点である。1回のワークショップで人がエキスパート・ジェネラリストになるわけではない。しかしワークショップはよいスタートを切らせ、同僚たちが毎日取り組んでいる課題を見通す明確な窓になる。その見通しがあると、分野をまたぐ作業への障壁が下がり、誰もが自分の使う製品やプラットフォームへの理解を深められる。
 
 <!-- ### The workshop structure - Building the miniature -->
 
@@ -406,7 +406,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- ## Expert Generalists still need Specialists -->
 
-## エキスパート・ジェネラリストに今も必要なスペシャリスト
+## エキスパート・ジェネラリストにもスペシャリストは必要
 
 ![](https://martinfowler.com/articles/expert-generalist/still-need-specialists.png)
 
@@ -420,7 +420,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- With someone with specialist knowledge present, a less knowledgeable Expert Generalist can quickly ask a question when they are faced with a task that needs the depth. Similarly the specialist should review the work of less knowledgeable colleagues, so they can spot when folks are taking the wrong path and show them the better way. -->
 
-スペシャリストの知識を持つ人がいれば、知識の浅いエキスパート・ジェネラリストは、深さが必要な作業に直面したときすぐに質問できる。同じように、スペシャリストは知識の浅い同僚の仕事をレビューすべきである。そうすれば、誰かが誤った道に進んでいるのに気づき、よりよいやり方を示せる。
+スペシャリストの知識を持つ人がいれば、その分野に詳しくないエキスパート・ジェネラリストは、深さが必要な作業に直面したときすぐに質問できる。同じように、スペシャリストはその分野に詳しくない同僚の仕事をレビューすべきである。そうすれば、誰かが誤った道に進んでいるのに気づき、よりよいやり方を示せる。
 
 <!-- We think it is important to have such a specialist available full-time on the team. Much of their value comes from being responsive to questions and issues as they come up. In this situation, the important cost to monitor is the [Cost of Delay](https://en.wikipedia.org/wiki/Cost_of_delay) - the speed of resolving questions is much more important that the utilization of the specialists. So it's worth having a full-time specialist even if it means they aren't fully occupied.2 -->
 
@@ -434,11 +434,11 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- All of this does need everyone involved to have right kind of collaborative attitudes. The specialist needs to be someone who is keen to share their knowledge with everyone else on the team, and is approachable with dumb questions. The Expert Generalists need be comfortable demonstrating their ignorance, and actually enjoy being told they are doing something wrong in an unfamiliar environment. All in all there needs to be plenty of psychological safety around. -->
 
-こうしたことすべてには、関わる全員が正しい種類の協働的な姿勢を持っていることが必要である。スペシャリストは、自分の知識をチームの全員と進んで分かち合い、ばかげた質問でも気軽にできる相手でなければならない。エキスパート・ジェネラリストは、自分の無知をさらけ出すことに抵抗がなく、見慣れない環境で間違ったことをしていると指摘されるのを実際に楽しめなければならない。要するに、心理的安全性が十分にある必要がある。
+こうしたことすべてには、関わる全員がふさわしい協働の姿勢を持っていることが必要である。スペシャリストは、自分の知識をチームの全員と進んで分かち合い、ばかげた質問でも気軽にできる相手でなければならない。エキスパート・ジェネラリストは、自分の無知をさらけ出すことに抵抗がなく、見慣れない環境で間違ったことをしていると指摘されるのを実際に楽しめなければならない。要するに、心理的安全性が十分にある必要がある。
 
 <!-- And, of course, the people with specialist skills can often be Expert Generalists themselves, with the specialty being legs in their T. -->
 
-そしてもちろん、スペシャリストのスキルを持つ人自身がエキスパート・ジェネラリストであることも多い。その場合の専門分野は、その人のT型の脚にあたる。
+そしてもちろん、スペシャリストのスキルを持つ人自身がエキスパート・ジェネラリストであることも多い。その場合の専門分野は、その人の「T」の脚にあたる。
 
 <!-- The flip-side of this is the danger of teams that consist only of specialists. Things outside their specialty can easily be missed. For example a data engineering team that's full of specialist data engineers can miss anything that isn't specific to data engineering, such as quality strategy, release management, and value articulation. -->
 
@@ -460,7 +460,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- We've noticed that Expert Generalists approach working with LLMs in a different way. Rather than looking for “the answer”, they prompt them to generate questions, explaining mechanisms, and providing examples and even tools that help explore the underlying mechanisms of an idea. -->
 
-私たちは、エキスパート・ジェネラリストがLLMとの作業に異なるやり方で取り組むことに気づいた。彼らは「答え」を求めるのではなく、LLMに問いを生成させ、仕組みを説明させ、例を示させ、さらには考えの根底にある仕組みを探るのに役立つツールまで作らせる。
+私たちは、エキスパート・ジェネラリストがLLMとの作業に異なるやり方で取り組むことに気づいた。彼らは「答え」を求めるのではなく、LLMに問いを生成させ、仕組みを説明させ、考えの根底にある仕組みを探るのに役立つ例や、さらにはツールまで示させる。
 
 <!-- So, despite the early days of this technology, we think that the rise of LLMs will further enhance the importance of skilled Expert Generalists, and thus incentivize enterprises to put more effort into identifying, and training people with these skills. -->
 
@@ -480,7 +480,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- Expert Generalists can unplug the pipes. Sometimes they do this by making the interaction smoother due to their overlapping skills, sometimes they know enough to do some of these dependent tasks themselves. Indeed one of the greatest values an Expert Generalist brings is the ability to Get Things Done. The customer-focus drives a good Expert Generalist to use their collaborativeness, curiosity, and skills blend to drive features to completion. If it requires crossing competency boundaries, they will find a way to do it. If they need to rapidly acquire some deeper skills, they will do so. They do risk taking on more than they can chew in the process, but that ability to close the deal is often imperative in getting critical software out the door. -->
 
-エキスパート・ジェネラリストは、詰まった配管を通すことができる。重なり合うスキルを生かしてやりとりを滑らかにすることもあれば、依存する作業の一部を自分でこなせるだけの知識を持っていることもある。実際、エキスパート・ジェネラリストがもたらす最大の価値の1つは、物事をやり遂げる力である。よいエキスパート・ジェネラリストは顧客志向に突き動かされ、協働性、好奇心、スキルの組み合わせを使って、機能を完成まで推し進める。能力の境界を越える必要があれば、その方法を見つける。より深いスキルをすばやく身につける必要があれば、そうする。その過程で手に負えないほど引き受けてしまう危険はある。しかし最後までやりきるその力は、重要なソフトウェアを世に出すうえで欠かせないことが多い。
+エキスパート・ジェネラリストは、詰まった配管を通すことができる。重なり合うスキルを生かしてやりとりを滑らかにすることもあれば、依存する作業の一部を自分でこなせるだけの知識を持っていることもある。実際、エキスパート・ジェネラリストがもたらす最大の価値の1つは、物事をやり遂げる力である。よいエキスパート・ジェネラリストは顧客志向に突き動かされ、協働性、好奇心、スキルの組み合わせを使って、機能を完成まで推し進める。職能の境界を越える必要があれば、その方法を見つける。より深いスキルをすばやく身につける必要があれば、そうする。その過程で手に負えないほど引き受けてしまう危険はある。しかし最後までやりきるその力は、重要なソフトウェアを世に出すうえで欠かせないことが多い。
 
 ![](https://martinfowler.com/articles/expert-generalist/get-done.png)
 
@@ -494,7 +494,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- The presence of Expert Generalists crossing the competency boundaries can also increase knowledge transfer between competency groups, increasing everyone's sympathy for related domains. This mechanism also encourages specialists to explore the Expert Generalist skill for themselves. -->
 
-能力の境界を越えるエキスパート・ジェネラリストがいると、能力ごとのグループのあいだの知識の移転も増え、誰もが関連領域への共感を深める。この仕組みは、スペシャリストが自らエキスパート・ジェネラリストのスキルを探ることも促す。
+職能の境界を越えて動くエキスパート・ジェネラリストがいると、職能グループのあいだの知識の移転も増え、誰もが関連領域への共感を深める。この仕組みは、スペシャリストが自らエキスパート・ジェネラリストのスキルを探ることも促す。
 
 ![](https://martinfowler.com/articles/expert-generalist/right-tool.png)
 
@@ -508,7 +508,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- The broad view that Expert Generalist develops naturally leads them towards leadership roles. Crossing specialties encourages them to develop communication skills, particularly skills on explaining different disciplines to each other. Collaboration naturally grows relationships with key people around an organization. Customer-focus, Getting Things Done, build credibility with business leadership. Organizations that take deliberate steps to nurture Expert Generalists can reap the reward by growing technologists with a strategic perspective, without necessarily pushing them into management tracks. -->
 
-エキスパート・ジェネラリストが培う広い視野は、自然と彼らをリーダーの役割へと導く。専門分野を越えることで、コミュニケーションのスキル、特に異なる分野を互いに説明するスキルが育つ。協働すれば、組織じゅうの鍵となる人々との関係が自然に育つ。顧客志向と物事をやり遂げる力は、ビジネスのリーダーからの信頼を築く。エキスパート・ジェネラリストを意図して育てる手を打つ組織は、必ずしも管理職の道に押し込まなくても、戦略的な視点を持つ技術者を育てるという成果を得られる。
+エキスパート・ジェネラリストが培う広い視野は、自然と彼らをリーダーの役割へと導く。専門分野を越えることで、コミュニケーションのスキル、特に、異なる分野の人どうしに互いの分野を説明するスキルが育つ。協働すれば、組織じゅうの鍵となる人々との関係が自然に育つ。顧客志向と物事をやり遂げる力は、ビジネスのリーダーからの信頼を築く。エキスパート・ジェネラリストを意図して育てる手を打つ組織は、必ずしも管理職の道に押し込まなくても、戦略的な視点を持つ技術者を育てるという成果を得られる。
 
 ![](https://martinfowler.com/articles/expert-generalist/Connect%20Dots.png)
 
@@ -518,7 +518,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- All that said, despite the fact that we are clearly big proponents of Expert Generalists, there are downsides. Perhaps the greatest is that although we've found it possible to assess people for their Expert Generalist skill, it's a difficult task, often requiring intensive participation from known-capable Expert Generalists. Years on the job, quizzes, and certifications are much easier tests to administer (although we are cynical about how they relate to delivering value). -->
 
-とはいえ、私たちが明らかにエキスパート・ジェネラリストの大の支持者であるにもかかわらず、欠点もある。おそらく最大の欠点は、評価の難しさである。エキスパート・ジェネラリストのスキルを評価することはできると私たちは分かっているが、それは難しい作業で、多くの場合、能力が確かだと分かっているエキスパート・ジェネラリストが集中的に関わる必要がある。勤続年数、小テスト、認定資格のほうが、はるかに実施しやすい試験である（それらが価値を届けることとどう関係するかについて、私たちは冷ややかに見ているが）。
+とはいえ、私たちが明らかにエキスパート・ジェネラリストの大の支持者であるにもかかわらず、欠点もある。おそらく最大の欠点は、評価の難しさである。エキスパート・ジェネラリストのスキルを評価することはできると私たちは分かっているが、それは難しい作業で、多くの場合、能力が確かだと分かっているエキスパート・ジェネラリストが集中的に関わる必要がある。経験年数、小テスト、認定資格のほうが、はるかに実施しやすい試験である（それらが価値を届けることとどう関係するかについて、私たちは冷ややかに見ているが）。
 
 <!-- A team full of Expert Generalists, but without particular skills for the central domains and platforms they are working on, will be less productive - at least until the Expert Generalists develop those skills. As we mentioned earlier, it's important to have someone with those deep skills on the team, who can either be specialist in that domain or an Expert Generalist who has that as one of the legs in their “T”. -->
 
@@ -526,7 +526,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- All in all, we've seen so many of our colleagues develop their Expert Generalist skill, without the name, and build upon it to be critical parts of successful technology and business initiatives. They are the people we have learned from, the people our clients go to with problems to solve and opportunities to exploit. Our hope with this article is that more people in our profession (and perhaps others) will start to recognize “Expert Generalist” as a first-class skill, and put more effort in describing its characteristics, how to assess it, and how to grow it. We believe that giving this skill proper recognition can do much to improve the practice of our profession. -->
 
-総じて私たちは、多くの同僚が、その名前こそないまま、エキスパート・ジェネラリストのスキルを伸ばし、それを土台に、成功した技術やビジネスの取り組みの要となる存在になるのを見てきた。私たちは彼らから学んできたし、顧客は解決すべき問題や生かすべき機会を抱えて彼らのもとを訪れる。この記事を通じて私たちが望むのは、この職業の（そしておそらくほかの職業の）より多くの人が「エキスパート・ジェネラリスト」を第一級のスキルとして認め始め、その特徴、評価の仕方、育て方を記述することにより力を注ぐようになることである。このスキルを正当に認めることは、私たちの職業の実践をよくするうえで大きな役割を果たしうると私たちは信じている。
+総じて私たちは、多くの同僚が、その名前こそないまま、エキスパート・ジェネラリストのスキルを伸ばし、それを土台に、成功した技術やビジネスの取り組みの要となる存在になるのを見てきた。私たちは彼らから学んできたし、クライアントは解決すべき問題や生かすべき機会を抱えて彼らのもとを訪れる。この記事を通じて私たちが望むのは、この職業の（そしておそらくほかの職業の）より多くの人が「エキスパート・ジェネラリスト」を第一級のスキルとして認め始め、その特徴、評価の仕方、育て方を記述することにより力を注ぐようになることである。このスキルを正当に認めることは、私たちの職業の実践をよくするうえで大きな役割を果たしうると私たちは信じている。
 
 <!-- ## Takeaways -->
 
@@ -617,7 +617,7 @@ Chris Fordは、組織にエキスパート・ジェネラリストが必要な�
 * _2025年7月2日：_ 記事の残りを公開
 * _2025年7月1日：_ スペシャリストとの協働とLLMの節を公開
 * _2025年6月25日：_ 「エキスパート・ジェネラリストの育成」を公開
-* _2025年6月24日：_ 「エキスパート・ジェネラリストの評価」を公開し、段落「スキルの組み合わせの縦棒が表すのは……」を追加
-* _2025年6月19日：_ 残る3つの特徴を公開
-* _2025年6月18日：_ 最初の3つの特徴を含む第1回を公開
+* _2025年6月24日：_ 「エキスパート・ジェネラリストの評価」を公開し、段落「スキル構成のTの縦棒が表すのは……」を追加
+* _2025年6月19日：_ 残る3つの特性を公開
+* _2025年6月18日：_ 最初の3つの特性を含む第1回を公開
 * _2025年5月9日：_ 執筆開始
