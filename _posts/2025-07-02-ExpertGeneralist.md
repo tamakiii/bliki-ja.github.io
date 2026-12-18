@@ -42,7 +42,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- When I began in software in the 1980s I was dismissed as an “object guy” by database folks and as a “data modeler” by object folks. I've since been dismissed as a “patterns guy”, “agile guy”, “architecture guy”, “java guy”, “ruby guy”, and “anti-architect guy”. I'm now a past-it gray-beard surviving on drinking the intellectual blood of my younger colleagues. It's tasty. -->
 
-1980年代にソフトウェアの仕事を始めたとき、私はデータベースの人たちからは「オブジェクト屋」として、オブジェクトの人たちからは「データモデラー」として相手にされなかった。それ以来、「パターン屋」「アジャイル屋」「アーキテクチャ屋」「Java屋」「Ruby屋」「反アーキテクト屋」として片づけられてきた。今では盛りを過ぎた白髭の年寄りで、若い同僚たちの知的な生き血をすすって生き延びている。これがなかなか美味い。
+1980年代にソフトウェアの仕事を始めたとき、私はデータベースの人たちからは「オブジェクト屋」として、オブジェクトの人たちからは「データモデラー」として片づけられた。それ以来、「パターン屋」「アジャイル屋」「アーキテクチャ屋」「Java屋」「Ruby屋」「反アーキテクト屋」として片づけられてきた。今では盛りを過ぎた白髭の年寄りで、若い同僚たちの知的な生き血をすすって生き延びている。これがなかなか美味い。
 
 <!-- [technical leadership](https://martinfowler.com/tags/technical%20leadership.html) -->
 
@@ -104,11 +104,11 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- So over the last year or so we have started to resist this industry-wide push for narrow skills, by calling out this quality, which we call an **Expert Generalist**. Why did we use the word “expert”? There are two sides to real expertise. The first is the familiar depth: a detailed command of one domain's inner workings. The second, crucial in our fast-moving field is the ability to learn quickly, spot the fundamentals that run beneath shifting tools and trends, and apply them wherever we land. As an example from software teams, developers who roam across languages, architectures, and problem spaces may seem like “jack-of-all-trades, master-of-none,” yet repeated dives below surface differences help them develop durable, principle-level mastery. Over time these generalists can dissect unfamiliar challenges, spot first-principles patterns, and make confident design decisions with the assurance of a specialist - and faster. Being such a generalist is itself a sophisticated expertise. -->
 
-そこで私たちはこの1年ほど、この資質を名指しすることで、業界全体に広がる狭いスキルへの圧力に抗い始めた。私たちはこの資質を**エキスパート・ジェネラリスト**と呼んでいる。なぜ「エキスパート」という語を使ったのか。本当の専門性には2つの面がある。1つ目はおなじみの深さで、1つの領域の内部の仕組みを細部まで使いこなせることである。2つ目は、変化の速いこの分野で決定的に重要なもので、すばやく学び、移り変わるツールや流行の下に流れる基礎を見抜き、どこに降り立ってもそれを応用できる力である。ソフトウェアチームの例を挙げれば、言語、アーキテクチャ、問題領域を渡り歩く開発者は「器用貧乏」に見えるかもしれない。しかし表面の違いの下へ繰り返し潜ることで、彼らは長持ちする、原理のレベルでの熟達を身につける。時間がたつと、こうしたジェネラリストは見慣れない課題を分解し、第一原理に根ざしたパターンを見抜き、スペシャリストと同じ確信をもって、しかもより速く設計の判断を下せるようになる。そのようなジェネラリストであること自体が、高度な専門性なのである。
+そこで私たちはこの1年ほど、この資質を名指しすることで、業界全体に広がる狭いスキルへの圧力に抗い始めた。私たちはこの資質を**エキスパート・ジェネラリスト**と呼んでいる。なぜ「エキスパート」という語を使ったのか。本当の専門性には2つの面がある。1つ目はおなじみの深さで、1つの領域の内部の仕組みを細部まで使いこなせることである。2つ目は、変化の速いこの分野で決定的に重要なもので、すばやく学び、移り変わるツールや流行の下に流れる基礎を見抜き、どこに降り立ってもそれを応用できる力である。ソフトウェアチームの例を挙げれば、言語、アーキテクチャ、問題領域を渡り歩く開発者は「器用貧乏」に見えるかもしれない。しかし表面の違いの下へ繰り返し潜ることで、彼らは古びない、原理のレベルでの熟達を身につける。時間がたつと、こうしたジェネラリストは見慣れない課題を分解し、第一原理に根ざしたパターンを見抜き、スペシャリストと同じ確信をもって、しかもより速く設計の判断を下せるようになる。そのようなジェネラリストであること自体が、高度な専門性なのである。
 
 <!-- We've long noticed that not just anyone succeeds as an Expert Generalist, but once we understand the traits that are key for such Expert Generalists, organizations can shape learning programs, hiring filters, and career paths that deliberately develop them. Indeed our hiring and career progression at Thoughtworks has been cultivating this skill for over two decades, but doing so informally. We think the industry needs to change gears, and treat Expert Generalist as a first-class skill in its own right: something we name, assess, and train for. (But beware, we find many Expert Generalists, including at least one author of this article, cringe at the word “expert”.) -->
 
-私たちは以前から、誰もがエキスパート・ジェネラリストとして成功するわけではないことに気づいていた。しかし、エキスパート・ジェネラリストにとって鍵となる特性をいったん理解すれば、組織はそうした人を意図して育てる学習プログラム、採用の選考基準、キャリアパスを形づくることができる。実際、Thoughtworksの採用とキャリアの進め方は20年以上にわたってこのスキルを育ててきたが、それは非公式なやり方だった。業界はやり方を切り替え、エキスパート・ジェネラリストをそれ自体として第一級のスキル、つまり名前を付け、評価し、鍛える対象として扱う必要があると私たちは考える。（ただし注意してほしい。この記事の著者の少なくとも1人を含め、多くのエキスパート・ジェネラリストは「エキスパート」という言葉に身をすくめる。）
+私たちは以前から、誰もがエキスパート・ジェネラリストとして成功するわけではないことに気づいていた。しかし、エキスパート・ジェネラリストにとって鍵となる特性をいったん理解すれば、組織はそうした人を意図して育てる学習プログラム、採用の選考基準、キャリアパスを形づくることができる。実際、Thoughtworksの採用とキャリアの進め方は20年以上にわたってこのスキルを育ててきたが、それは非公式なやり方だった。業界はやり方を切り替え、エキスパート・ジェネラリストをそれ自体として第一級のスキル、つまり名前を付け、評価し、鍛える対象として扱う必要があると私たちは考える。（ただし注意してほしい。この記事の著者の少なくとも1人を含め、多くのエキスパート・ジェネラリストは「エキスパート」という言葉にむずがゆさを覚える。）
 
 <!-- ## The Characteristics of an Expert Generalist -->
 
@@ -138,11 +138,11 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- ### Collaborativeness -->
 
-### 協調性
+### 協働性
 
 <!-- Learning about a new topic area may require reading, watching videos, and prototyping. But we see the greatest aid here is another vital characteristic: collaborativeness. A wise Expert Generalist knows that they can never really learn about most of the things they run into. Their T-shape will grow several legs, but never enough to span all the things they need to know, let alone want to know. Working with people who do have those deeper skills is essential to being effective in new domains. -->
 
-新しい分野について学ぶには、読んだり、動画を見たり、試作したりする必要があるかもしれない。しかし私たちが最大の助けだと考えるのは、もう1つの欠かせない特性、協調性である。賢明なエキスパート・ジェネラリストは、自分が出会うものの大半について、本当に学び尽くすことは決してできないと知っている。彼らのT字には何本かの脚が伸びるだろうが、知らなければならないことすべてにわたるほどにはならないし、知りたいことすべてとなればなおさらである。新しい領域で成果を上げるには、そうした深いスキルを実際に持つ人たちと一緒に働くことが欠かせない。
+新しい分野について学ぶには、読んだり、動画を見たり、試作したりする必要があるかもしれない。しかし私たちが最大の助けだと考えるのは、もう1つの欠かせない特性、協働性である。賢明なエキスパート・ジェネラリストは、自分が出会うものの大半について、本当に学び尽くすことは決してできないと知っている。彼らのT型の脚は何本か伸びるだろうが、知らなければならないことすべてにわたるほどにはならないし、知りたいことすべてとなればなおさらである。新しい領域で成果を上げるには、そうした深いスキルを実際に持つ人たちと一緒に働くことが欠かせない。
 
 ![](https://martinfowler.com/articles/expert-generalist/Collaborate%20with%20Stones.png)
 
@@ -156,7 +156,7 @@ _コンピュータシステムが高度になるにつれて、深い専門性�
 
 <!-- An effective combination of collaborative curiosity requires humility. Often when encountering new domains we see things that don't seem to make sense. Effective generalists react to that by first understanding why this odd behavior is the way it is, because there's usually a reason, indeed a good reason considering its context. Sometimes, that reason is no longer valid, or was missing an important consideration in the first place. In that situation a newcomer can add considerable value by questioning the orthodoxy. But at other times the reason was, and is still valid - at least to some extent. Humility encourages the Expert Generalist to not leap into challenging things until they are sure they understand the full context. -->
 
-協調的な好奇心を効果的に組み合わせるには、謙虚さが要る。新しい領域に出会うと、筋が通らないように見えるものによく出くわす。成果を上げるジェネラリストはそれに対して、まずその奇妙なふるまいがなぜそうなっているのかを理解しようとする。たいていは理由があり、その状況を考えれば、むしろもっともな理由であるからだ。その理由がもう成り立たなくなっていることもあれば、そもそも重要な考慮が抜けていたこともある。そうした場合、新参者は定説を問い直すことで大きな価値をもたらせる。しかし別の場合には、その理由は当時も今も、少なくともある程度は成り立っている。謙虚さがあるから、エキスパート・ジェネラリストは、文脈全体を理解したと確信するまで、物事に異を唱えることに飛びつかない。
+好奇心を協働とうまく組み合わせるには、謙虚さが要る。新しい領域に出会うと、筋が通らないように見えるものによく出くわす。成果を上げるジェネラリストはそれに対して、まずその奇妙なふるまいがなぜそうなっているのかを理解しようとする。たいていは理由があり、その状況を考えれば、むしろもっともな理由であるからだ。その理由がもう成り立たなくなっていることもあれば、そもそも重要な考慮が抜けていたこともある。そうした場合、新参者は定説を問い直すことで大きな価値をもたらせる。しかし別の場合には、その理由は当時も今も、少なくともある程度は成り立っている。謙虚さがあるから、エキスパート・ジェネラリストは、文脈全体を理解したと確信するまで、物事に異を唱えることに飛びつかない。
 
 <!-- This humility extends to recognizing the different trade-offs we see across architectures. An architecture designed to support large volumes of simple transactions will differ from one designed to handle a few complex interactions. Expert Generalists are comfortable in a world where different trade-offs make sense in different circumstances, usually because their travels have exposed them to these differences. -->
 
@@ -242,7 +242,7 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
-私たちは、メカニカル・シンパシーという考え方はソフトウェアにおいてもっと広い意味を持つと考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のある利用の流れのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
+私たちは、メカニカル・シンパシーという考え方はソフトウェアにおいてもっと広い意味を持つと考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある（訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。メカニカル・シンパシーのシンパシーと同じ語である）。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のある利用の流れのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- This also shows itself with new teams. When joining a new team, expert generalists tend to listen to the established ways that a team works, introducing different approaches thoughtfully. Even when coming in as leaders, they don't default to tearing up existing workflows in favor of those more familiar to them. Their curiosity extends to understanding why different people work in different ways, trying out unfamiliar working styles, then incorporating their experience to develop practices to improve from the current state. -->
 
@@ -434,11 +434,11 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- All of this does need everyone involved to have right kind of collaborative attitudes. The specialist needs to be someone who is keen to share their knowledge with everyone else on the team, and is approachable with dumb questions. The Expert Generalists need be comfortable demonstrating their ignorance, and actually enjoy being told they are doing something wrong in an unfamiliar environment. All in all there needs to be plenty of psychological safety around. -->
 
-こうしたことすべてには、関わる全員が正しい種類の協調的な姿勢を持っていることが必要である。スペシャリストは、自分の知識をチームの全員と進んで分かち合い、ばかげた質問でも気軽にできる相手でなければならない。エキスパート・ジェネラリストは、自分の無知をさらけ出すことに抵抗がなく、見慣れない環境で間違ったことをしていると指摘されるのを実際に楽しめなければならない。要するに、心理的安全性が十分にある必要がある。
+こうしたことすべてには、関わる全員が正しい種類の協働的な姿勢を持っていることが必要である。スペシャリストは、自分の知識をチームの全員と進んで分かち合い、ばかげた質問でも気軽にできる相手でなければならない。エキスパート・ジェネラリストは、自分の無知をさらけ出すことに抵抗がなく、見慣れない環境で間違ったことをしていると指摘されるのを実際に楽しめなければならない。要するに、心理的安全性が十分にある必要がある。
 
 <!-- And, of course, the people with specialist skills can often be Expert Generalists themselves, with the specialty being legs in their T. -->
 
-そしてもちろん、スペシャリストのスキルを持つ人自身がエキスパート・ジェネラリストであることも多い。その場合の専門分野は、その人のT字の脚にあたる。
+そしてもちろん、スペシャリストのスキルを持つ人自身がエキスパート・ジェネラリストであることも多い。その場合の専門分野は、その人のT型の脚にあたる。
 
 <!-- The flip-side of this is the danger of teams that consist only of specialists. Things outside their specialty can easily be missed. For example a data engineering team that's full of specialist data engineers can miss anything that isn't specific to data engineering, such as quality strategy, release management, and value articulation. -->
 
@@ -480,7 +480,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- Expert Generalists can unplug the pipes. Sometimes they do this by making the interaction smoother due to their overlapping skills, sometimes they know enough to do some of these dependent tasks themselves. Indeed one of the greatest values an Expert Generalist brings is the ability to Get Things Done. The customer-focus drives a good Expert Generalist to use their collaborativeness, curiosity, and skills blend to drive features to completion. If it requires crossing competency boundaries, they will find a way to do it. If they need to rapidly acquire some deeper skills, they will do so. They do risk taking on more than they can chew in the process, but that ability to close the deal is often imperative in getting critical software out the door. -->
 
-エキスパート・ジェネラリストは、詰まった配管を通すことができる。重なり合うスキルを生かしてやりとりを滑らかにすることもあれば、依存する作業の一部を自分でこなせるだけの知識を持っていることもある。実際、エキスパート・ジェネラリストがもたらす最大の価値の1つは、物事をやり遂げる力である。よいエキスパート・ジェネラリストは顧客志向に突き動かされ、協調性、好奇心、スキルの組み合わせを使って、機能を完成まで推し進める。能力の境界を越える必要があれば、その方法を見つける。より深いスキルをすばやく身につける必要があれば、そうする。その過程で手に負えないほど引き受けてしまう危険はある。しかし最後までやりきるその力は、重要なソフトウェアを世に出すうえで欠かせないことが多い。
+エキスパート・ジェネラリストは、詰まった配管を通すことができる。重なり合うスキルを生かしてやりとりを滑らかにすることもあれば、依存する作業の一部を自分でこなせるだけの知識を持っていることもある。実際、エキスパート・ジェネラリストがもたらす最大の価値の1つは、物事をやり遂げる力である。よいエキスパート・ジェネラリストは顧客志向に突き動かされ、協働性、好奇心、スキルの組み合わせを使って、機能を完成まで推し進める。能力の境界を越える必要があれば、その方法を見つける。より深いスキルをすばやく身につける必要があれば、そうする。その過程で手に負えないほど引き受けてしまう危険はある。しかし最後までやりきるその力は、重要なソフトウェアを世に出すうえで欠かせないことが多い。
 
 ![](https://martinfowler.com/articles/expert-generalist/get-done.png)
 
@@ -550,7 +550,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 - エキスパート・ジェネラリストには、いくつかの鍵となる特性が共通している
     - 好奇心
-    - 協調性
+    - 協働性
     - 顧客志向
     - 基礎知識の重視
     - スペシャリストとジェネラリストのスキルの組み合わせ
