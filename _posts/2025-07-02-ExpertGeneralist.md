@@ -134,16 +134,16 @@ tags: [technical leadership, team organization, collaboration, article]
 
 ### 好奇心
 
+<!-- Expert Generalists display a lot of curiosity. When confronted with a new technology or domain, their default reaction is to want to discover more about it, to see how it can be used effectively. They are quite happy to spend time just exploring the new topic area, building up some familiarity before using it in action. For most, learning new topics is a pleasure in itself, whether or not it's immediately applicable to their work. -->
+
+エキスパート・ジェネラリストは強い好奇心を示す。新しい技術や領域に出会ったとき、彼らがまず示す反応は、それについてもっと知り、どうすれば効果的に使えるかを確かめたいというものである。実際に使う前に、新しい分野をただ探索して慣れておくことに時間を使うのを、彼らはまったく苦にしない。彼らの多くにとって、新しいことを学ぶのはそれ自体が楽しみであり、すぐに仕事に役立つかどうかは関係がない。
+
 <!-- Expert generalists are full of curiosity -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/curiosity.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>エキスパート・ジェネラリストは好奇心にあふれている</figcaption>
 </figure>
-
-<!-- Expert Generalists display a lot of curiosity. When confronted with a new technology or domain, their default reaction is to want to discover more about it, to see how it can be used effectively. They are quite happy to spend time just exploring the new topic area, building up some familiarity before using it in action. For most, learning new topics is a pleasure in itself, whether or not it's immediately applicable to their work. -->
-
-エキスパート・ジェネラリストは強い好奇心を示す。新しい技術や領域に出会ったとき、彼らがまず示す反応は、それについてもっと知り、どうすれば効果的に使えるかを確かめたいというものである。実際に使う前に、新しい分野をただ探索して慣れておくことに時間を使うのを、彼らはまったく苦にしない。彼らの多くにとって、新しいことを学ぶのはそれ自体が楽しみであり、すぐに仕事に役立つかどうかは関係がない。
 
 <!-- This characteristic is noticeable when Expert Generalists get an answer to a question. Rather than just typing in some code from Stack Overflow, an Expert Generalist's curiosity usually motivates them to ensure they understand the answer, taking the opportunity to expand their knowledge, and check that the answer they got is appropriate. It's also present when asking a question. There is an art to asking questions that elicit deeper answers without leading the witness. -->
 
@@ -157,16 +157,16 @@ tags: [technical leadership, team organization, collaboration, article]
 
 新しい分野について学ぶには、読んだり、動画を見たり、試作したりする必要があるかもしれない。しかし私たちが最大の助けだと考えるのは、もう1つの欠かせない特性、協働性である。賢明なエキスパート・ジェネラリストは、自分が出会うものの大半について、本当に学び尽くすことは決してできないと知っている。彼らのT型の脚は何本か伸びるだろうが、知らなければならないことすべてにわたるほどにはならないし、知りたいことすべてとなればなおさらである。新しい領域で成果を上げるには、そうした深いスキルを実際に持つ人たちと一緒に働くことが欠かせない。
 
+<!-- Working with an otherly-skilled worker allows the generalist to contribute while the skilled collaborator spots more effective paths that only a specialist would know. The generalist appreciates these corrections, learning from them. Learning involves both knowing more about the new domain, but also learning to differentiate between areas where the generalist can do primary contributions and areas where the generalist needs help from the specialist. We notice Expert Generalists are never afraid to ask for help, they know there is much they are ignorant of, and are eager to involve those who can navigate through those areas. -->
+
+異なるスキルを持つ人と一緒に働けば、ジェネラリストが貢献するあいだに、スキルを持つ協働者はスペシャリストにしか分からない、もっと効果的な道筋を見つけてくれる。ジェネラリストはこうした指摘をありがたく受け止め、そこから学ぶ。ここでの学びには、新しい領域についてより多く知ることだけでなく、ジェネラリストが主として貢献できる部分と、スペシャリストの助けが要る部分とを見分けられるようになることも含まれる。エキスパート・ジェネラリストは助けを求めることを決して恐れない。自分が知らないことはたくさんあると分かっていて、そうした部分を切り抜けられる人を進んで巻き込む。
+
 <!-- We can never know every topic, so we collaborate with experts. -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/Collaborate%20with%20Stones.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>私たちはあらゆる分野を知ることはできないので、専門家と協働する。</figcaption>
 </figure>
-
-<!-- Working with an otherly-skilled worker allows the generalist to contribute while the skilled collaborator spots more effective paths that only a specialist would know. The generalist appreciates these corrections, learning from them. Learning involves both knowing more about the new domain, but also learning to differentiate between areas where the generalist can do primary contributions and areas where the generalist needs help from the specialist. We notice Expert Generalists are never afraid to ask for help, they know there is much they are ignorant of, and are eager to involve those who can navigate through those areas. -->
-
-異なるスキルを持つ人と一緒に働けば、ジェネラリストが貢献するあいだに、スキルを持つ協働者はスペシャリストにしか分からない、もっと効果的な道筋を見つけてくれる。ジェネラリストはこうした指摘をありがたく受け止め、そこから学ぶ。ここでの学びには、新しい領域についてより多く知ることだけでなく、ジェネラリストが主として貢献できる部分と、スペシャリストの助けが要る部分とを見分けられるようになることも含まれる。エキスパート・ジェネラリストは助けを求めることを決して恐れない。自分が知らないことはたくさんあると分かっていて、そうした部分を切り抜けられる人を進んで巻き込む。
 
 <!-- An effective combination of collaborative curiosity requires humility. Often when encountering new domains we see things that don't seem to make sense. Effective generalists react to that by first understanding why this odd behavior is the way it is, because there's usually a reason, indeed a good reason considering its context. Sometimes, that reason is no longer valid, or was missing an important consideration in the first place. In that situation a newcomer can add considerable value by questioning the orthodoxy. But at other times the reason was, and is still valid - at least to some extent. Humility encourages the Expert Generalist to not leap into challenging things until they are sure they understand the full context. -->
 
@@ -180,16 +180,16 @@ tags: [technical leadership, team organization, collaboration, article]
 
 ### 顧客志向
 
+<!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
+
+この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、Kathy Sierraの考え方を私たちは支持している。
+
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/curious-no-focus.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>焦点がなければ、際限のない好奇心は涙に終わるだけである。</figcaption>
 </figure>
-
-<!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
-
-この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、Kathy Sierraの考え方を私たちは支持している。
 
 <!-- Customer-focus is the necessary lens to focus curiosity. Expert generalists prioritize their attention on the things that will help them help their users to excel. This encourages learning about what their customers do, and how they can improve their work. It focuses attention on technologies that contribute to building those things. Customer-focus energizes collaboration, encouraging the exchange of information between customer and technologist, and allowing the Expert Generalist to coordinate other technologists towards enabling the customers' excellence. -->
 
@@ -199,16 +199,16 @@ tags: [technical leadership, team organization, collaboration, article]
 
 ### 基礎知識の重視
 
+<!-- Software development is a vast field, where nobody can know everything, or even a reasonable fraction of everything, so we all need to prioritize what topics we learn. Expert Generalists favor fundamental knowledge, that doesn't become outdated with changes when platforms update. These are often expressed as patterns or principles. Such knowledge tends to age slowly, and is applicable when folks move into new environments. For example the basic moves of refactoring are the same whatever language you are programming, the core patterns of distributed systems reappear regularly (and it's no coincidence that's why we wrote books on those topics - we like book sales that last for many years). -->
+
+ソフトウェア開発は広大な分野で、誰もすべてを知ることはできないし、すべてのうちのそれなりの割合を知ることさえできない。だから誰もが、どの話題を学ぶかに優先順位を付けなければならない。エキスパート・ジェネラリストは、プラットフォームが更新されても古びない基礎知識を重んじる。こうした知識は、パターンや原則として表されることが多い。この種の知識はゆっくりとしか古びず、新しい環境に移っても応用できる。たとえばリファクタリングの基本の手は、どの言語でプログラムを書いていても同じであり、分散システムの中核となるパターンは繰り返し現れる（私たちがそうした題材の本を書いたのも偶然ではない。何年も売れ続ける本が好きなのだ）。
+
 <!-- Novices entering a new field see a tangle of concepts, but Expert Generalists recognize patterns from elsewhere. -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/untangle.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>新しい分野に入った初心者には、概念がもつれ合っているように見える。しかしエキスパート・ジェネラリストは、ほかで見たパターンをそこに見て取る。</figcaption>
 </figure>
-
-<!-- Software development is a vast field, where nobody can know everything, or even a reasonable fraction of everything, so we all need to prioritize what topics we learn. Expert Generalists favor fundamental knowledge, that doesn't become outdated with changes when platforms update. These are often expressed as patterns or principles. Such knowledge tends to age slowly, and is applicable when folks move into new environments. For example the basic moves of refactoring are the same whatever language you are programming, the core patterns of distributed systems reappear regularly (and it's no coincidence that's why we wrote books on those topics - we like book sales that last for many years). -->
-
-ソフトウェア開発は広大な分野で、誰もすべてを知ることはできないし、すべてのうちのそれなりの割合を知ることさえできない。だから誰もが、どの話題を学ぶかに優先順位を付けなければならない。エキスパート・ジェネラリストは、プラットフォームが更新されても古びない基礎知識を重んじる。こうした知識は、パターンや原則として表されることが多い。この種の知識はゆっくりとしか古びず、新しい環境に移っても応用できる。たとえばリファクタリングの基本の手は、どの言語でプログラムを書いていても同じであり、分散システムの中核となるパターンは繰り返し現れる（私たちがそうした題材の本を書いたのも偶然ではない。何年も売れ続ける本が好きなのだ）。
 
 <!-- ### Blend of Generalist and Specialist Skills -->
 
@@ -234,6 +234,10 @@ tags: [technical leadership, team organization, collaboration, article]
 
 ### 関連領域への共感
 
+<!-- Expert generalists often find themselves in unfamiliar territory—be it a new software stack, a new domain, or a new role. Rather than chasing exhaustive detail from day one, they cultivate a rough, perceptive sense of what works in the new environment. That helps them make choices that go with the grain—even when it differs from their previous experience. -->
+
+エキスパート・ジェネラリストは、新しいソフトウェアスタックであれ、新しい領域であれ、新しい役割であれ、見慣れない場所に身を置くことが多い。彼らは初日から細部を網羅しようとするのではなく、新しい環境で何がうまくいくかについての、大まかだが鋭い感覚を養う。その感覚があるから、以前の経験と違っていても、その環境の性質に逆らわない選択ができる。
+
 <!--
 > You don’t have to be an engineer to be a racing driver, but you do have to have mechanical sympathy
 >
@@ -244,13 +248,13 @@ tags: [technical leadership, team organization, collaboration, article]
 >
 > -- Jackie Stewart
 
-<!-- Expert generalists often find themselves in unfamiliar territory—be it a new software stack, a new domain, or a new role. Rather than chasing exhaustive detail from day one, they cultivate a rough, perceptive sense of what works in the new environment. That helps them make choices that go with the grain—even when it differs from their previous experience. -->
-
-エキスパート・ジェネラリストは、新しいソフトウェアスタックであれ、新しい領域であれ、新しい役割であれ、見慣れない場所に身を置くことが多い。彼らは初日から細部を網羅しようとするのではなく、新しい環境で何がうまくいくかについての、大まかだが鋭い感覚を養う。その感覚があるから、以前の経験と違っていても、その環境の性質に逆らわない選択ができる。
-
 <!-- Jackie Stewart, a triple Formula 1 world champion (1969-73), described how, while he wasn't an engineer of the cars he drove, he [still needed a sense of how they worked](https://www.carandclassic.com/magazine/mechanical-sympathy-understanding-our-classics/), how they responded to what the driver was trying to do, a sense he called “mechanical sympathy”. Martin Thompson [brought this concept into software](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html), by talking about how a similar knowledge of how computer hardware works is vital to writing high-performance software. -->
 
 F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は、自分が運転する車のエンジニアではなかったものの、[車がどう動くのか](https://www.carandclassic.com/magazine/mechanical-sympathy-understanding-our-classics/)、ドライバーがしようとすることに車がどう反応するのかについての感覚はやはり必要だったと語り、その感覚を「メカニカル・シンパシー」と呼んだ。Martin Thompsonは、コンピュータのハードウェアがどう動くかについて同じような知識を持つことが、高性能なソフトウェアを書くうえで欠かせないと論じて、[この概念をソフトウェアに持ち込んだ](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html)。
+
+<!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
+
+メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある（訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す）。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
@@ -258,10 +262,6 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 <img src="https://martinfowler.com/articles/expert-generalist/Platform%20Sympathy.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>抽象化は役に立つが、エキスパート・ジェネラリストは、使うプラットフォームの特性を直観的に感じ取ることで多くを得る</figcaption>
 </figure>
-
-<!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
-
-メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある（訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す）。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- This also shows itself with new teams. When joining a new team, expert generalists tend to listen to the established ways that a team works, introducing different approaches thoughtfully. Even when coming in as leaders, they don't default to tearing up existing workflows in favor of those more familiar to them. Their curiosity extends to understanding why different people work in different ways, trying out unfamiliar working styles, then incorporating their experience to develop practices to improve from the current state. -->
 
@@ -279,16 +279,16 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 ### 採用
 
+<!-- Traditional interview loops still revolve around product trivia—“Explain Spark’s shuffle stages,” “How does Databricks Delta time-travel work?” A candidate who has never touched those tools can still be exactly the kind of person we need: someone who quickly grasps unfamiliar concepts, breaks complex systems into manageable parts, and collaborates across functions. Focusing on a single stack or cloud provider risks filtering out such talent. -->
+
+従来の一連の面接は、いまだに製品に関する細かな知識を中心に回っている。「Sparkのシャッフルのステージを説明してください」「Databricks Deltaのタイムトラベルはどう動きますか」といった具合である。こうしたツールに触れたことのない候補者でも、私たちが必要とするまさにその種の人でありうる。見慣れない概念をすばやくつかみ、複雑なシステムを扱える部分に分解し、職能を越えて協働できる人である。単一のスタックやクラウドプロバイダーに焦点を当てると、そうした人材をふるい落としてしまうおそれがある。
+
 <!-- How can we tell if a generalist is an **expert** generalist? -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/gen-or-egen.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>あるジェネラリストが<strong>エキスパート</strong>・ジェネラリストかどうかは、どうすれば分かるのか。</figcaption>
 </figure>
-
-<!-- Traditional interview loops still revolve around product trivia—“Explain Spark’s shuffle stages,” “How does Databricks Delta time-travel work?” A candidate who has never touched those tools can still be exactly the kind of person we need: someone who quickly grasps unfamiliar concepts, breaks complex systems into manageable parts, and collaborates across functions. Focusing on a single stack or cloud provider risks filtering out such talent. -->
-
-従来の一連の面接は、いまだに製品に関する細かな知識を中心に回っている。「Sparkのシャッフルのステージを説明してください」「Databricks Deltaのタイムトラベルはどう動きますか」といった具合である。こうしたツールに触れたことのない候補者でも、私たちが必要とするまさにその種の人でありうる。見慣れない概念をすばやくつかみ、複雑なシステムを扱える部分に分解し、職能を越えて協働できる人である。単一のスタックやクラウドプロバイダーに焦点を当てると、そうした人材をふるい落としてしまうおそれがある。
 
 <!-- To surface that potential, widen the conversation beyond tool recall. Ask candidates to talk through past experiences: -->
 
@@ -344,16 +344,16 @@ F1で3度世界チャンピオンになったJackie Stewart（1969〜73年）は
 
 ITの潮流は、新たなビジネスの機会を開く画期的な発明をきっかけに起こる。製品の提供者やツールベンダーはすばやく製品を作り、業界の関心は、その下にある技術の潮流よりもツールやフレームワークの専門知識に移りがちである。たとえば1990年代、グラフィカルユーザーインターフェースを持つ2層アーキテクチャが流行したとき、本質的なスキルはオブジェクト指向プログラミングと、その反復的で協働的な設計を身につけることだった。ところが注目のほとんどは、Rational Roseのようなツール、C++というプログラミング言語、Microsoft Foundation Classesのようなフレームワークに集まった。Webが登場したときには、Webのアーキテクチャと地球規模のキャッシュを理解することが決定的に重要だったが、初期の熱狂はJ2EEのような技術に引き寄せられた。複雑なマイクロサービスベースのアーキテクチャ、ビッグデータ技術、膨大なDevOpsのツールチェーンを抱える今日のクラウドの時代には、分散システムという基礎となる分野がしばしば見過ごされ、特定のツールの認定資格が幅をきかせている。
 
+<!-- One of the biggest problems with excessive focus on tools and framework expertise is when it is cemented into organizational structures. Teams and organisations get structured around tool expertise, with hardened boundaries making it difficult for people from one team to acquire skills from others. Beyond language preferences like Python or Java, you can see this crystallise in the three most common software verticals—Application Development, Data Engineering, and DevOps. Are labels like “Application Development,” “DevOps,” and “Data Engineer” just harmless shorthand for the work we do? Not really. Once these words harden into career lanes, they solidify the very silos that the **Agile and DevOps culture** was meant to dismantle. The labels become an organisational anti-pattern—turning flow into a series of hand-offs when it should be a cross-functional sprint. All three share the same distributed-systems foundations, and anyone who masters those fundamentals can navigate all three without getting lost in each vertical's ever-growing toolset. An expert generalist recognizes this and makes the deliberate effort to master those fundamentals. -->
+
+ツールやフレームワークの専門知識に偏りすぎることの最大の問題の1つは、それが組織構造に固定されてしまうことである。チームや組織がツールの専門知識を軸に編成され、境界が硬くなって、あるチームの人が別のチームからスキルを得るのが難しくなる。PythonかJavaかといった言語の好みにとどまらず、これは最もよくある3つのソフトウェアの縦割り、すなわちアプリケーション開発、データエンジニアリング、DevOpsとして結晶化しているのが見て取れる。「アプリケーション開発」「DevOps」「データエンジニア」といったラベルは、私たちの仕事を表す無害な略称にすぎないのだろうか。そうではない。これらの言葉がキャリアの持ち場として固まると、**アジャイルとDevOpsの文化**が解体しようとしていたサイロそのものを固めてしまう。ラベルは組織のアンチパターンになり、職能横断のスプリントであるべき流れを、引き継ぎの連続に変えてしまう。3つとも同じ分散システムの基礎を共有しており、その基礎を身につけた人なら誰でも、それぞれの縦割りで増え続けるツール群に迷い込むことなく、3つすべてを渡り歩ける。エキスパート・ジェネラリストはこのことを認識しており、意識してその基礎を身につけようと努める。
+
 <!-- Understanding of light and composition is valuable whatever tools we use for the portrait -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/FundamentalsRatherThanTools.png" alt="" style="margin: 0 auto;" width="300">
 <figcaption>肖像画にどんな道具を使うとしても、光と構図の理解には価値がある</figcaption>
 </figure>
-
-<!-- One of the biggest problems with excessive focus on tools and framework expertise is when it is cemented into organizational structures. Teams and organisations get structured around tool expertise, with hardened boundaries making it difficult for people from one team to acquire skills from others. Beyond language preferences like Python or Java, you can see this crystallise in the three most common software verticals—Application Development, Data Engineering, and DevOps. Are labels like “Application Development,” “DevOps,” and “Data Engineer” just harmless shorthand for the work we do? Not really. Once these words harden into career lanes, they solidify the very silos that the **Agile and DevOps culture** was meant to dismantle. The labels become an organisational anti-pattern—turning flow into a series of hand-offs when it should be a cross-functional sprint. All three share the same distributed-systems foundations, and anyone who masters those fundamentals can navigate all three without getting lost in each vertical's ever-growing toolset. An expert generalist recognizes this and makes the deliberate effort to master those fundamentals. -->
-
-ツールやフレームワークの専門知識に偏りすぎることの最大の問題の1つは、それが組織構造に固定されてしまうことである。チームや組織がツールの専門知識を軸に編成され、境界が硬くなって、あるチームの人が別のチームからスキルを得るのが難しくなる。PythonかJavaかといった言語の好みにとどまらず、これは最もよくある3つのソフトウェアの縦割り、すなわちアプリケーション開発、データエンジニアリング、DevOpsとして結晶化しているのが見て取れる。「アプリケーション開発」「DevOps」「データエンジニア」といったラベルは、私たちの仕事を表す無害な略称にすぎないのだろうか。そうではない。これらの言葉がキャリアの持ち場として固まると、**アジャイルとDevOpsの文化**が解体しようとしていたサイロそのものを固めてしまう。ラベルは組織のアンチパターンになり、職能横断のスプリントであるべき流れを、引き継ぎの連続に変えてしまう。3つとも同じ分散システムの基礎を共有しており、その基礎を身につけた人なら誰でも、それぞれの縦割りで増え続けるツール群に迷い込むことなく、3つすべてを渡り歩ける。エキスパート・ジェネラリストはこのことを認識しており、意識してその基礎を身につけようと努める。
 
 <!-- Why does our attention keep drifting toward tool expertise? It isn't because people are shortsighted or lazy; it's because the fundamentals are hard to see amid the noise. Key ideas hide under stacks of product docs, YouTube tutorials, vendor blogs, and conference talks. At one end of the spectrum lie dense academic papers and university courses; at the other, vendor certifications tied to a single product. Connecting these dots — cutting through the surface to reach the essentials — takes deliberate effort. One proven aid is the language of patterns: reusable problem-solution pairs that capture the core principle without the brand labels. That's why we belive in investing in exploring, distilling, and sharing such patterns — so the industry conversation can shift from “Which tool should I learn next?” to “Which underlying principles and patterns must I master?” -->
 
@@ -431,13 +431,13 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 ## エキスパート・ジェネラリストにもスペシャリストは必要
 
-<figure style="text-align: center;">
-<img src="https://martinfowler.com/articles/expert-generalist/still-need-specialists.png" alt="" style="margin: 0 auto;" width="300">
-</figure>
-
 <!-- While we've spent this article praising the Expert Generalist, we simultaneously do not deny the value of specialist knowledge. Even the most skilled Expert Generalist may have to spend valuable time figuring out the details of how to do something with a new platform. Their knowledge of common patterns helps them know what to look for, their skill helps them research faster, but it's still longer than what a specialist already knows. Furthermore an Expert Generalist may miss a vital technique that's particular to a domain, essentially because the Expert Generalist doesn't know what they don't know - a trap a specialist is far less likely to fall into. In our experience, a team of Expert Generalists without specialist knowledge of the core technology of their work will still get the job done, but will be significantly slower than a team with specialist skills on board. -->
 
 この記事ではエキスパート・ジェネラリストを称えてきたが、同時に私たちはスペシャリストの知識の価値を否定しない。最も腕のよいエキスパート・ジェネラリストでも、新しいプラットフォームで何かをする細かなやり方を突き止めるのに、貴重な時間を費やさなければならないことがある。共通のパターンの知識は何を探せばよいかを教えてくれるし、そのスキルがあれば調べるのも速いが、それでもスペシャリストがすでに知っていることに比べれば時間がかかる。さらに、エキスパート・ジェネラリストは、ある領域に特有の欠かせない技法を見落とすことがある。要するに、エキスパート・ジェネラリストは自分が何を知らないかを知らないからであり、これはスペシャリストならはるかに陥りにくい罠である。私たちの経験では、仕事の中核となる技術についてスペシャリストの知識を持たないエキスパート・ジェネラリストのチームでも、仕事はやり遂げる。ただし、スペシャリストのスキルを持つ人がいるチームよりかなり遅くなる。
+
+<figure style="text-align: center;">
+<img src="https://martinfowler.com/articles/expert-generalist/still-need-specialists.png" alt="" style="margin: 0 auto;" width="300">
+</figure>
 
 <!-- The point here is that to be the most efficient, the team needs some specialist skill. There needs to be at least one deep specialist on a team for any core technology that the team is working with. But we've found that, providing the team is collaborating effectively, we don't need very many. Often one or maybe two people is quite enough. -->
 
@@ -451,16 +451,16 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 そうしたスペシャリストがチームにフルタイムでいることが重要だと、私たちは考えている。その価値の多くは、質問や問題が出てきたそのときに応じられることから生まれる。この状況で注視すべき重要なコストは[遅延コスト（Cost of Delay）](https://en.wikipedia.org/wiki/Cost_of_delay)である。質問を解決する速さのほうが、スペシャリストの稼働率よりはるかに重要である。だから、手が空く時間があるとしても、フルタイムのスペシャリストを置く価値はある。[^2]
 
+<!-- All of this does need everyone involved to have right kind of collaborative attitudes. The specialist needs to be someone who is keen to share their knowledge with everyone else on the team, and is approachable with dumb questions. The Expert Generalists need be comfortable demonstrating their ignorance, and actually enjoy being told they are doing something wrong in an unfamiliar environment. All in all there needs to be plenty of psychological safety around. -->
+
+こうしたことすべてには、関わる全員がふさわしい協働の姿勢を持っていることが必要である。スペシャリストは、自分の知識をチームの全員と進んで分かち合い、ばかげた質問でも気軽にできる相手でなければならない。エキスパート・ジェネラリストは、自分の無知をさらけ出すことに抵抗がなく、見慣れない環境で間違ったことをしていると指摘されるのを実際に楽しめなければならない。要するに、心理的安全性が十分にある必要がある。
+
 <!-- The wider experience of Expert Generalists enables them to provide new perspectives to specialists, helping them grow outside of their silo. -->
 
 <figure style="text-align: center; color: #555;">
 <img src="https://martinfowler.com/articles/expert-generalist/perspectives.png" alt="" style="margin: 0 auto;" width="360">
 <figcaption>エキスパート・ジェネラリストは経験が広いので、スペシャリストに新しい視点をもたらし、スペシャリストがサイロの外で成長するのを助けられる。</figcaption>
 </figure>
-
-<!-- All of this does need everyone involved to have right kind of collaborative attitudes. The specialist needs to be someone who is keen to share their knowledge with everyone else on the team, and is approachable with dumb questions. The Expert Generalists need be comfortable demonstrating their ignorance, and actually enjoy being told they are doing something wrong in an unfamiliar environment. All in all there needs to be plenty of psychological safety around. -->
-
-こうしたことすべてには、関わる全員がふさわしい協働の姿勢を持っていることが必要である。スペシャリストは、自分の知識をチームの全員と進んで分かち合い、ばかげた質問でも気軽にできる相手でなければならない。エキスパート・ジェネラリストは、自分の無知をさらけ出すことに抵抗がなく、見慣れない環境で間違ったことをしていると指摘されるのを実際に楽しめなければならない。要するに、心理的安全性が十分にある必要がある。
 
 <!-- And, of course, the people with specialist skills can often be Expert Generalists themselves, with the specialty being legs in their T. -->
 
@@ -474,13 +474,13 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 ## LLM時代のエキスパート・ジェネラリスト
 
-<figure style="text-align: center;">
-<img src="https://martinfowler.com/articles/expert-generalist/eg-with-llms.png" alt="" style="margin: 0 auto;" width="300">
-</figure>
-
 <!-- Large Language Models and tools based on LLMs are growing in prominence. We've observed that Expert Generalist capabilities are considerably more valuable with these LLMs. The relationship between Expert Generalists and LLMs is often similar to that between Expert Generalists and specialists in a team. Similarly to a specialist, an LLM can rapidly answer questions that an Expert Generalist will have when working in a new domain. This significantly lowers the barrier for exploring completely new and unfamiliar tools, offering a quick way to get started. -->
 
 大規模言語モデル（LLM）と、LLMに基づくツールの存在感が増している。こうしたLLMがあると、エキスパート・ジェネラリストの能力がかなり価値を増すことを、私たちは観察してきた。エキスパート・ジェネラリストとLLMの関係は、チームにおけるエキスパート・ジェネラリストとスペシャリストの関係に似ていることが多い。スペシャリストと同じように、LLMは、エキスパート・ジェネラリストが新しい領域で働くときに抱く疑問にすばやく答えられる。これにより、まったく新しく見慣れないツールを探る障壁が大きく下がり、すばやく取りかかる手段が得られる。
+
+<figure style="text-align: center;">
+<img src="https://martinfowler.com/articles/expert-generalist/eg-with-llms.png" alt="" style="margin: 0 auto;" width="300">
+</figure>
 
 <!-- An Expert Generalist, armed with a solid grasp of fundamentals and the knack to master principles and patterns, can truly harness the power of LLMs. They're not just asking an LLM to write code in a new language; they're able to ask more insightful questions, critically assess the AI-generated suggestions against their broader understanding, and adapt those suggestions to fit sound architectural patterns. Their curiosity discourages them from simply accepting an answer, but to understand how proposed solutions work - which is exactly the behavior needed to overcome the unreliability inherent in LLM-given advice. -->
 
@@ -525,6 +525,10 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 職能の境界を越えて動くエキスパート・ジェネラリストがいると、職能グループのあいだの知識の移転も増え、誰もが関連領域への共感を深める。この仕組みは、スペシャリストが自らエキスパート・ジェネラリストのスキルを探ることも促す。
 
+<!-- Specialists tend to use their familiar tool in contexts where it doesn't make sense. We can't fault them for that, if you've never seen a screwdriver, you'll naturally reach for a hammer first. Expert Generalists are more likely to pick appropriate tools. There is a risk there, of introducing too many tools into an environment. Sometimes it's better to use a familiar-but-inferior tool, than to introduce a complicated tool for a narrow task that's a burden once the Expert Generalist moves on. A wise Expert Generalist will take that factor into account. -->
+
+スペシャリストは、なじみのツールを筋の通らない文脈でも使いがちである。それを責めることはできない。ドライバーを見たことがなければ、まずハンマーに手が伸びるのは当然である。エキスパート・ジェネラリストのほうが、適切なツールを選ぶ可能性が高い。ただしそこには、環境にツールを持ち込みすぎる危険がある。狭い作業のために複雑なツールを導入すると、エキスパート・ジェネラリストが去ったあとで重荷になる。それよりも、なじみはあるが劣るツールを使うほうがよい場合もある。賢明なエキスパート・ジェネラリストは、その点も考慮に入れる。
+
 <!-- Those who are familiar with more tools, are better able to choose the right tool for the job. -->
 
 <figure style="text-align: center; color: #555;">
@@ -532,13 +536,13 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 <figcaption>より多くのツールを知っている人ほど、仕事に合ったツールを選べる。</figcaption>
 </figure>
 
-<!-- Specialists tend to use their familiar tool in contexts where it doesn't make sense. We can't fault them for that, if you've never seen a screwdriver, you'll naturally reach for a hammer first. Expert Generalists are more likely to pick appropriate tools. There is a risk there, of introducing too many tools into an environment. Sometimes it's better to use a familiar-but-inferior tool, than to introduce a complicated tool for a narrow task that's a burden once the Expert Generalist moves on. A wise Expert Generalist will take that factor into account. -->
-
-スペシャリストは、なじみのツールを筋の通らない文脈でも使いがちである。それを責めることはできない。ドライバーを見たことがなければ、まずハンマーに手が伸びるのは当然である。エキスパート・ジェネラリストのほうが、適切なツールを選ぶ可能性が高い。ただしそこには、環境にツールを持ち込みすぎる危険がある。狭い作業のために複雑なツールを導入すると、エキスパート・ジェネラリストが去ったあとで重荷になる。それよりも、なじみはあるが劣るツールを使うほうがよい場合もある。賢明なエキスパート・ジェネラリストは、その点も考慮に入れる。
-
 <!-- The broad view that Expert Generalist develops naturally leads them towards leadership roles. Crossing specialties encourages them to develop communication skills, particularly skills on explaining different disciplines to each other. Collaboration naturally grows relationships with key people around an organization. Customer-focus, Getting Things Done, build credibility with business leadership. Organizations that take deliberate steps to nurture Expert Generalists can reap the reward by growing technologists with a strategic perspective, without necessarily pushing them into management tracks. -->
 
 エキスパート・ジェネラリストが培う広い視野は、自然と彼らをリーダーの役割へと導く。専門分野を越えることで、コミュニケーションのスキル、特に、異なる分野の人どうしに互いの分野を説明するスキルが育つ。協働すれば、組織じゅうの鍵となる人々との関係が自然に育つ。顧客志向と物事をやり遂げる力は、ビジネスのリーダーからの信頼を築く。エキスパート・ジェネラリストを意図して育てる手を打つ組織は、必ずしも管理職の道に押し込まなくても、戦略的な視点を持つ技術者を育てるという成果を得られる。
+
+<!-- All that said, despite the fact that we are clearly big proponents of Expert Generalists, there are downsides. Perhaps the greatest is that although we've found it possible to assess people for their Expert Generalist skill, it's a difficult task, often requiring intensive participation from known-capable Expert Generalists. Years on the job, quizzes, and certifications are much easier tests to administer (although we are cynical about how they relate to delivering value). -->
+
+とはいえ、私たちが明らかにエキスパート・ジェネラリストの大の支持者であるにもかかわらず、欠点もある。おそらく最大の欠点は、評価の難しさである。エキスパート・ジェネラリストのスキルを評価することはできると私たちは分かっているが、それは難しい作業で、多くの場合、能力が確かだと分かっているエキスパート・ジェネラリストが集中的に関わる必要がある。経験年数、小テスト、認定資格のほうが、はるかに実施しやすい試験である（それらが価値を届けることとどう関係するかについて、私たちは冷ややかに見ているが）。
 
 <!-- An expert Generalist can spot patterns, connect the dots and have a perspective that the specialists might not. This insight often leads to a solution that might have stayed hidden -->
 
@@ -546,10 +550,6 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 <img src="https://martinfowler.com/articles/expert-generalist/Connect%20Dots.png" alt="" style="margin: 0 auto;" width="300">
 <figcaption>エキスパート・ジェネラリストはパターンを見抜き、点と点を結び、スペシャリストが持たないかもしれない視点を持てる。この洞察が、隠れたままだったかもしれない解決策につながることが多い。</figcaption>
 </figure>
-
-<!-- All that said, despite the fact that we are clearly big proponents of Expert Generalists, there are downsides. Perhaps the greatest is that although we've found it possible to assess people for their Expert Generalist skill, it's a difficult task, often requiring intensive participation from known-capable Expert Generalists. Years on the job, quizzes, and certifications are much easier tests to administer (although we are cynical about how they relate to delivering value). -->
-
-とはいえ、私たちが明らかにエキスパート・ジェネラリストの大の支持者であるにもかかわらず、欠点もある。おそらく最大の欠点は、評価の難しさである。エキスパート・ジェネラリストのスキルを評価することはできると私たちは分かっているが、それは難しい作業で、多くの場合、能力が確かだと分かっているエキスパート・ジェネラリストが集中的に関わる必要がある。経験年数、小テスト、認定資格のほうが、はるかに実施しやすい試験である（それらが価値を届けることとどう関係するかについて、私たちは冷ややかに見ているが）。
 
 <!-- A team full of Expert Generalists, but without particular skills for the central domains and platforms they are working on, will be less productive - at least until the Expert Generalists develop those skills. As we mentioned earlier, it's important to have someone with those deep skills on the team, who can either be specialist in that domain or an Expert Generalist who has that as one of the legs in their “T”. -->
 
