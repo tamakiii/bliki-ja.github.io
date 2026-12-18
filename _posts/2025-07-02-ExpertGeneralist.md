@@ -182,7 +182,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
 
-この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、Kathy Sierraの考え方を私たちは支持している。
+この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
 
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
@@ -250,7 +250,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- Jackie Stewart, a triple Formula 1 world champion (1969-73), described how, while he wasn't an engineer of the cars he drove, he [still needed a sense of how they worked](https://www.carandclassic.com/magazine/mechanical-sympathy-understanding-our-classics/), how they responded to what the driver was trying to do, a sense he called “mechanical sympathy”. Martin Thompson [brought this concept into software](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html), by talking about how a similar knowledge of how computer hardware works is vital to writing high-performance software. -->
 
-F1で3度世界チャンピオンになったジャッキー・スチュワート（1969〜73年）は、自分が運転する車のエンジニアではなかったものの、[車がどう動くのか](https://www.carandclassic.com/magazine/mechanical-sympathy-understanding-our-classics/)、ドライバーがしようとすることに車がどう反応するのかについての感覚はやはり必要だったと語り、その感覚を「メカニカル・シンパシー」と呼んだ。Martin Thompsonは、コンピュータのハードウェアがどう動くかについて同じような知識を持つことが、高性能なソフトウェアを書くうえで欠かせないと論じて、[この概念をソフトウェアに持ち込んだ](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html)。
+F1で3度世界チャンピオンになったジャッキー・スチュワート（Jackie Stewart、1969〜73年）は、自分が運転する車のエンジニアではなかったものの、[車がどう動くのか](https://www.carandclassic.com/magazine/mechanical-sympathy-understanding-our-classics/)、ドライバーがしようとすることに車がどう反応するのかについての感覚はやはり必要だったと語り、その感覚を「メカニカル・シンパシー」と呼んだ。Martin Thompsonは、コンピュータのハードウェアがどう動くかについて同じような知識を持つことが、高性能なソフトウェアを書くうえで欠かせないと論じて、[この概念をソフトウェアに持ち込んだ](https://mechanical-sympathy.blogspot.com/2011/07/why-mechanical-sympathy.html)。
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
@@ -605,7 +605,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- If you've enjoyed Gitanjali's illustrations for this article, you should check out her illustrated guides. They are written for impressionable 15 year-olds to convince them that technology isn't awful. (You're allowed to enjoy them if you're over 15 too.) -->
 
-この記事のGitanjaliのイラストを気に入ったなら、Gitanjaliのイラスト付きガイドもぜひ見てほしい。感受性の強い15歳に向けて、技術はひどいものではないと納得してもらうために書かれている。（15歳を過ぎていても楽しんでかまわない。）
+この記事のギタンジャリのイラストを気に入ったなら、ギタンジャリのイラスト付きガイドもぜひ見てほしい。感受性の強い15歳に向けて、技術はひどいものではないと納得してもらうために書かれている。（15歳を過ぎていても楽しんでかまわない。）
 
 <!-- [Alan Turing](https://www.thoughtworks.com/en-gb/insights/blog/tribute-alan-turing) • [An illustrated guide to the Advanced Encryption Standard (AES)](https://www.thoughtworks.com/insights/blog/privacy/illustrated-guide-advanced-encryption-standard) • [Artificial Intelligence](https://www.thoughtworks.com/en-gb/insights/blog/illustrated-guide-artifical-intelligence) • [Autonomy](https://www.thoughtworks.com/en-gb/insights/blog/machine-learning-and-ai/illustrated-guide-autonomy) • [Complexity](https://www.thoughtworks.com/en-gb/insights/blog/emerging-tech/the-science-of-complexity) • [Green software engineering](https://www.thoughtworks.com/insights/blog/sustainability/illustrated-guide-green-software-engineering) • [Infrastructure as code](https://www.thoughtworks.com/insights/blog/continuous-delivery/infrastructure-as-code) • [Post-quantum cryptography](https://www.thoughtworks.com/insights/blog/emerging-tech/post-quantum-cryptography-illustrated-guide) • [Quantum Computing](https://www.thoughtworks.com/en-gb/insights/blog/quantum-computing-illustrated-guide) • [RSA Maths](https://www.thoughtworks.com/insights/blog/rsa-maths-worked-out) • [Secrets](https://www.thoughtworks.com/insights/blog/how-tell-secrets-test) • [Web3](https://www.thoughtworks.com/insights/blog/emerging-tech/web3-illustrated-guide) -->
 
@@ -651,8 +651,8 @@ Chris Fordは、組織にエキスパート・ジェネラリストが必要な�
 
 <!-- 1: Kent Beck came up with the metaphor of [“paint drip people”](https://tidyfirst.substack.com/p/paint-drip-people), although a problem with this metaphor is that paint-drips aren't usually something we desire. “π-shape” at least admits two deeper skills, but again implies an arbitrary limit that doesn't work in practice. “Comb-shaped” implies many deeper skills, which is good, but it also implies they are all the same depth, which isn't true. -->
 
-[^1]: ケント・ベックは[「ペンキの垂れ跡型の人（paint drip people）」](https://tidyfirst.substack.com/p/paint-drip-people)という比喩を考え出した。ただしこの比喩には、ペンキの垂れ跡はふつう望ましいものではないという問題がある。「π型」は少なくとも深いスキルが2つあることを認めるが、やはり実際には当てはまらない恣意的な上限を含意してしまう。「櫛型」は深いスキルが多くあることを含意する点はよいが、それらがすべて同じ深さであることも含意してしまい、これは事実と違う。
+[^1]: ケント・ベック（Kent Beck）は[「ペンキの垂れ跡型の人（paint drip people）」](https://tidyfirst.substack.com/p/paint-drip-people)という比喩を考え出した。ただしこの比喩には、ペンキの垂れ跡はふつう望ましいものではないという問題がある。「π型」は少なくとも深いスキルが2つあることを認めるが、やはり実際には当てはまらない恣意的な上限を含意してしまう。「櫛型」は深いスキルが多くあることを含意する点はよいが、それらがすべて同じ深さであることも含意してしまい、これは事実と違う。
 
 <!-- 2: This also indicates how to tell if you don't have enough specialists on a team: measure how long it takes to answer questions. This follows [Reinertsen's advice](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20) to monitor queue sizes. -->
 
-[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[Reinertsenの助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)に沿ったものである。
+[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)に沿ったものである。
