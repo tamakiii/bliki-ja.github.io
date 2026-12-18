@@ -620,17 +620,18 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- 1: Kent Beck came up with the metaphor of [“paint drip people”](https://tidyfirst.substack.com/p/paint-drip-people), although a problem with this metaphor is that paint-drips aren't usually something we desire. “π-shape” at least admits two deeper skills, but again implies an arbitrary limit that doesn't work in practice. “Comb-shaped” implies many deeper skills, which is good, but it also implies they are all the same depth, which isn't true. -->
 
-[^1]: ケント・ベック（Kent Beck）は[「ペンキの垂れ跡型の人（paint drip people）」](https://tidyfirst.substack.com/p/paint-drip-people)という比喩を考え出した。ただしこの比喩には、ペンキの垂れ跡はふつう望ましいものではないという問題がある。「π型」は少なくとも深いスキルが2つあることを認めるが、やはり実際には当てはまらない恣意的な上限を含意してしまう。「櫛型」は深いスキルが多くあることを含意する点はよいが、それらがすべて同じ深さであることも含意してしまい、これは事実と違う。
+[^1]: ケント・ベック（Kent Beck）は[「ペンキの垂れ跡型の人（paint drip people）」](https://tidyfirst.substack.com/p/paint-drip-people)という比喩を考え出した。ただしこの比喩には、ペンキの垂れ跡はふつう望ましいものではないという問題がある。「π型」は少なくとも深いスキルが2つあることを認めるが、やはり実際には当てはまらない恣意的な上限を含意してしまう。「櫛型（Comb-shaped）」は深いスキルが多くあることを含意する点はよいが、それらがすべて同じ深さであることも含意してしまい、これは事実と違う。
 
 <!-- 2: This also indicates how to tell if you don't have enough specialists on a team: measure how long it takes to answer questions. This follows [Reinertsen's advice](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20) to monitor queue sizes. -->
 
-[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)に沿ったものである。
+[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref4"><a href="#tn4">訳注4</a></sup>に沿ったものである。
 
 ## 訳注
 
 1. <span id="tn1"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。 <a href="#tnref1">↩︎</a>
 2. <span id="tn2"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。 <a href="#tnref2">↩︎</a>
 3. <span id="tn3"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref3">↩︎</a>
+4. <span id="tn4"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、日本語版は見当たらない。 <a href="#tnref4">↩︎</a>
 
 <!-- ## Acknowledgements -->
 
