@@ -579,7 +579,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 - Develop training just as much as for specialist skills
 -->
 
-- エキスパート・ジェネラリストには、いくつかの鍵となる特性が共通している
+- エキスパート・ジェネラリストには、いくつかの鍵となる特性が共通している<sup id="tnref4"><a href="#tn4">訳注4</a></sup>
     - 好奇心
     - 協働性
     - 顧客志向
@@ -624,7 +624,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- 2: This also indicates how to tell if you don't have enough specialists on a team: measure how long it takes to answer questions. This follows [Reinertsen's advice](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20) to monitor queue sizes. -->
 
-[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref4"><a href="#tn4">訳注4</a></sup>に沿ったものである。
+[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)<sup id="tnref5"><a href="#tn5">訳注5</a></sup>に沿ったものである。
 
 <!-- ## Acknowledgements -->
 
@@ -665,4 +665,5 @@ Chris Fordは、組織にエキスパート・ジェネラリストが必要な�
 1. <span id="tn1"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。 <a href="#tnref1">↩︎</a>
 2. <span id="tn2"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。マーチン・ファウラーは、記事の公開から8日後にウンメシュ・ジョシと出たThoughtworks Technology Podcastの回「[Why the tech industry needs Expert Generalists](https://www.thoughtworks.com/insights/podcasts/technology-podcasts/why-tech-industry-expert-generalists)」（2025年7月10日、英語、約43分）で、境界を越えるものを扱うときは境界の向こう側を少しのぞき、何が起きているかの感覚をつかむよう勧め、それを関連領域への共感を育てることだと言っている。 <a href="#tnref2">↩︎</a>
 3. <span id="tn3"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref3">↩︎</a>
-4. <span id="tn4"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、日本語版は見当たらない。 <a href="#tnref4">↩︎</a>
+4. <span id="tn4"></span>マーチン・ファウラーは[訳注2](#tn2)のポッドキャストの終わりで、記事で挙げた6つの特性は挙げられるすべてでも最良の6つでもなく、自分たちにとって筋の通った6つにすぎないと述べ、いまはぼやけた絵に焦点を合わせようとしているところだと言っている。 <a href="#tnref4">↩︎</a>
+5. <span id="tn5"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、日本語版は見当たらない。 <a href="#tnref5">↩︎</a>
