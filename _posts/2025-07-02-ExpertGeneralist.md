@@ -182,7 +182,7 @@ tags: [technical leadership, team organization, collaboration, article]
 
 <!-- This curiosity and eagerness to collaborate with people with different skills does raise a danger. Someone driven by curiosity can chase every shiny object. This is where the characteristic of customer-focus comes into play. We are often impressed with how an Expert Generalist takes each unfamiliar technology and questions how it helps the customer. We are fans of Kathy Sierra's notion that our purpose as software developers is to [help our customers become “badass”](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20) at what they do. -->
 
-この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
+この好奇心と、異なるスキルを持つ人と協働しようとする意欲には、危うさも伴う。好奇心に突き動かされる人は、光るものを片っ端から追いかけかねない。そこで効いてくるのが、顧客志向という特性である。エキスパート・ジェネラリストが見慣れない技術の一つひとつについて、それが顧客にどう役立つのかを問うさまに、私たちはしばしば感心する。ソフトウェア開発者としての私たちの目的は、顧客が自分の取り組むことで[「凄腕（badass）」になれるよう助けること](https://www.amazon.com/gp/product/1491919019/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1491919019&linkCode=as2&tag=martinfowlerc-20)[^badass]だという、キャシー・シエラ（Kathy Sierra）の考え方を私たちは支持している。
 
 <!-- Without a focus, unbounded curiosity just leads to tears. -->
 
@@ -254,7 +254,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
-メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある（訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す）。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
+メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある[^sympathy]。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
@@ -310,7 +310,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- **Example · Process-control engineer** We once met an engineer whose entire résumé was industrial PLC work—no general-purpose language, no web, no cloud. Yet his record of diagnosing control-system failures and the questions he asked during the interview showed exceptional learning agility. Hired for those qualities, he grew into a respected technical leader and later a product owner. Rejecting him for not knowing “our” tools would have been a costly miss. -->
 
-**例：プロセス制御のエンジニア** 以前に会ったあるエンジニアは、経歴がすべて産業用PLCの仕事だった。汎用言語も、Webも、クラウドも経験がなかった。それでも、制御システムの故障を診断してきた実績と、面接中にした質問から、並外れた学習の機敏さがうかがえた。その資質を買って採用したところ、彼は尊敬される技術リーダーに育ち、のちにはプロダクトオーナーになった。「私たちの」ツールを知らないという理由で不採用にしていたら、高くつく取りこぼしになっていただろう。
+**例：プロセス制御のエンジニア** 以前に会ったあるエンジニアは、経歴がすべて産業用PLC[^plc]の仕事だった。汎用言語も、Webも、クラウドも経験がなかった。それでも、制御システムの故障を診断してきた実績と、面接中にした質問から、並外れた学習の機敏さがうかがえた。その資質を買って採用したところ、彼は尊敬される技術リーダーに育ち、のちにはプロダクトオーナーになった。「私たちの」ツールを知らないという理由で不採用にしていたら、高くつく取りこぼしになっていただろう。
 
 <!-- ### Career progression -->
 
@@ -508,7 +508,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- Expert Generalists can unplug the pipes. Sometimes they do this by making the interaction smoother due to their overlapping skills, sometimes they know enough to do some of these dependent tasks themselves. Indeed one of the greatest values an Expert Generalist brings is the ability to Get Things Done. The customer-focus drives a good Expert Generalist to use their collaborativeness, curiosity, and skills blend to drive features to completion. If it requires crossing competency boundaries, they will find a way to do it. If they need to rapidly acquire some deeper skills, they will do so. They do risk taking on more than they can chew in the process, but that ability to close the deal is often imperative in getting critical software out the door. -->
 
-エキスパート・ジェネラリストは、詰まった配管を通すことができる。重なり合うスキルを生かしてやりとりを滑らかにすることもあれば、依存する作業の一部を自分でこなせるだけの知識を持っていることもある。実際、エキスパート・ジェネラリストがもたらす最大の価値の1つは、物事をやり遂げる力である。よいエキスパート・ジェネラリストは顧客志向に突き動かされ、協働性、好奇心、スキルの組み合わせを使って、機能を完成まで推し進める。職能の境界を越える必要があれば、その方法を見つける。より深いスキルをすばやく身につける必要があれば、そうする。その過程で手に負えないほど引き受けてしまう危険はある。しかし最後までやりきるその力は、重要なソフトウェアを世に出すうえで欠かせないことが多い。
+エキスパート・ジェネラリストは、詰まった配管を通すことができる。重なり合うスキルを生かしてやりとりを滑らかにすることもあれば、依存する作業の一部を自分でこなせるだけの知識を持っていることもある。実際、エキスパート・ジェネラリストがもたらす最大の価値の1つは、物事をやり遂げる力である。よいエキスパート・ジェネラリストは顧客志向に突き動かされ、協働性、好奇心、スキルの組み合わせを使って、機能を完成まで推し進める。コンピテンシー（competency）の境界を越える必要があれば、その方法を見つける。より深いスキルをすばやく身につける必要があれば、そうする。その過程で手に負えないほど引き受けてしまう危険はある。しかし最後までやりきるその力は、重要なソフトウェアを世に出すうえで欠かせないことが多い。
 
 <!-- Expert Generalists are particularly valuable at working across the specialist skill boundaries, handling interactions and filling in gaps. -->
 
@@ -523,7 +523,7 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 <!-- The presence of Expert Generalists crossing the competency boundaries can also increase knowledge transfer between competency groups, increasing everyone's sympathy for related domains. This mechanism also encourages specialists to explore the Expert Generalist skill for themselves. -->
 
-職能の境界を越えて動くエキスパート・ジェネラリストがいると、職能グループのあいだの知識の移転も増え、誰もが関連領域への共感を深める。この仕組みは、スペシャリストが自らエキスパート・ジェネラリストのスキルを探ることも促す。
+コンピテンシーの境界を越えて動くエキスパート・ジェネラリストがいると、コンピテンシーごとのグループのあいだの知識の移転も増え、誰もが関連領域への共感を深める。この仕組みは、スペシャリストが自らエキスパート・ジェネラリストのスキルを探ることも促す。
 
 <!-- Specialists tend to use their familiar tool in contexts where it doesn't make sense. We can't fault them for that, if you've never seen a screwdriver, you'll naturally reach for a hammer first. Expert Generalists are more likely to pick appropriate tools. There is a risk there, of introducing too many tools into an environment. Sometimes it's better to use a familiar-but-inferior tool, than to introduce a complicated tool for a narrow task that's a burden once the Expert Generalist moves on. A wise Expert Generalist will take that factor into account. -->
 
@@ -611,6 +611,28 @@ Parquetファイルを置くディレクトリを作り、それをテキスト�
 
 [Alan Turing](https://www.thoughtworks.com/en-gb/insights/blog/tribute-alan-turing) • [An illustrated guide to the Advanced Encryption Standard (AES)](https://www.thoughtworks.com/insights/blog/privacy/illustrated-guide-advanced-encryption-standard) • [Artificial Intelligence](https://www.thoughtworks.com/en-gb/insights/blog/illustrated-guide-artifical-intelligence) • [Autonomy](https://www.thoughtworks.com/en-gb/insights/blog/machine-learning-and-ai/illustrated-guide-autonomy) • [Complexity](https://www.thoughtworks.com/en-gb/insights/blog/emerging-tech/the-science-of-complexity) • [Green software engineering](https://www.thoughtworks.com/insights/blog/sustainability/illustrated-guide-green-software-engineering) • [Infrastructure as code](https://www.thoughtworks.com/insights/blog/continuous-delivery/infrastructure-as-code) • [Post-quantum cryptography](https://www.thoughtworks.com/insights/blog/emerging-tech/post-quantum-cryptography-illustrated-guide) • [Quantum Computing](https://www.thoughtworks.com/en-gb/insights/blog/quantum-computing-illustrated-guide) • [RSA Maths](https://www.thoughtworks.com/insights/blog/rsa-maths-worked-out) • [Secrets](https://www.thoughtworks.com/insights/blog/how-tell-secrets-test) • [Web3](https://www.thoughtworks.com/insights/blog/emerging-tech/web3-illustrated-guide)
 
+<!-- ## Footnotes -->
+
+## 注釈
+
+* 注釈はここに置かれる
+{:footnotes}
+
+<!-- 1: Kent Beck came up with the metaphor of [“paint drip people”](https://tidyfirst.substack.com/p/paint-drip-people), although a problem with this metaphor is that paint-drips aren't usually something we desire. “π-shape” at least admits two deeper skills, but again implies an arbitrary limit that doesn't work in practice. “Comb-shaped” implies many deeper skills, which is good, but it also implies they are all the same depth, which isn't true. -->
+
+[^1]: ケント・ベック（Kent Beck）は[「ペンキの垂れ跡型の人（paint drip people）」](https://tidyfirst.substack.com/p/paint-drip-people)という比喩を考え出した。ただしこの比喩には、ペンキの垂れ跡はふつう望ましいものではないという問題がある。「π型」は少なくとも深いスキルが2つあることを認めるが、やはり実際には当てはまらない恣意的な上限を含意してしまう。「櫛型」は深いスキルが多くあることを含意する点はよいが、それらがすべて同じ深さであることも含意してしまい、これは事実と違う。
+
+<!-- 2: This also indicates how to tell if you don't have enough specialists on a team: measure how long it takes to answer questions. This follows [Reinertsen's advice](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20) to monitor queue sizes. -->
+
+[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)に沿ったものである。
+
+[^badass]: 訳注：リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、日本語版は見当たらない。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)で読める。
+
+[^sympathy]: 訳注：ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。
+
+[^plc]: 訳注：プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。
+
+
 <!-- ## Acknowledgements -->
 
 ## 謝辞
@@ -644,15 +666,3 @@ Chris Fordは、組織にエキスパート・ジェネラリストが必要な�
 * _2025年6月19日：_ 残る3つの特性を公開
 * _2025年6月18日：_ 最初の3つの特性を含む第1回を公開
 * _2025年5月9日：_ 執筆開始
-
-<!-- ## Footnotes -->
-
-## 脚注
-
-<!-- 1: Kent Beck came up with the metaphor of [“paint drip people”](https://tidyfirst.substack.com/p/paint-drip-people), although a problem with this metaphor is that paint-drips aren't usually something we desire. “π-shape” at least admits two deeper skills, but again implies an arbitrary limit that doesn't work in practice. “Comb-shaped” implies many deeper skills, which is good, but it also implies they are all the same depth, which isn't true. -->
-
-[^1]: ケント・ベック（Kent Beck）は[「ペンキの垂れ跡型の人（paint drip people）」](https://tidyfirst.substack.com/p/paint-drip-people)という比喩を考え出した。ただしこの比喩には、ペンキの垂れ跡はふつう望ましいものではないという問題がある。「π型」は少なくとも深いスキルが2つあることを認めるが、やはり実際には当てはまらない恣意的な上限を含意してしまう。「櫛型」は深いスキルが多くあることを含意する点はよいが、それらがすべて同じ深さであることも含意してしまい、これは事実と違う。
-
-<!-- 2: This also indicates how to tell if you don't have enough specialists on a team: measure how long it takes to answer questions. This follows [Reinertsen's advice](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20) to monitor queue sizes. -->
-
-[^2]: これは、チームのスペシャリストが足りていないかどうかを見分ける方法も示している。質問に答えが出るまでにかかる時間を測ればよい。これは、待ち行列の大きさを監視せよという[ライナーセン（Reinertsen）の助言](https://www.amazon.com/gp/product/1935401009/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1935401009&linkCode=as2&tag=martinfowlerc-20)に沿ったものである。
