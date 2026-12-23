@@ -254,7 +254,7 @@ F1で3度世界チャンピオンになったジャッキー・スチュワー�
 
 <!-- We think that the notion of mechanical sympathy has a broader sense in software, in that we do need to cultivate such a sympathy for any adjacent domain to the ones we are working on. When working on a database design, we need such a sympathy for the user-interface so we can construct a design that will work smoothly with the user-experience. A user-experience designer needs such a sympathy with software constraints so when choosing between similarly valuable user flows, they take into account how hard it is to build them. -->
 
-メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感を養う必要がある<sup id="tnref2"><a href="#tn2">訳注2</a></sup>。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
+メカニカル・シンパシーという考え方は、ソフトウェアにおいてもっと広い意味を持つと私たちは考える。つまり、自分が取り組む領域に隣接するあらゆる領域に対して、こうした共感（sympathy）を養う必要がある<sup id="tnref2"><a href="#tn2">訳注2</a></sup>。データベースを設計するときには、ユーザーインターフェースへの共感が要る。そうすれば、ユーザー体験と滑らかにかみ合う設計を組み立てられる。ユーザー体験のデザイナーにはソフトウェアの制約への共感が要る。そうすれば、同じくらい価値のあるユーザーフローのどちらかを選ぶときに、それぞれを作るのがどれだけ難しいかを考えに入れられる。
 
 <!-- Abstractions are useful, but Expert Generalists gain much by an intuitive feel for the characteristics of the platforms they use -->
 
@@ -663,7 +663,7 @@ Chris Fordは、組織にエキスパート・ジェネラリストが必要な�
 ## 訳注
 
 1. <span id="tn1"></span>リンク先は、キャシー・シエラの著書『Badass: Making Users Awesome』（O'Reilly Media、2015年）。2026年12月18日の時点で、訳者が調べた範囲では日本語版を確認できなかった。原書は[O'Reilly Online Learning](https://www.oreilly.com/library/view/badass-making-users/9781491919057/)に収録されている。 <a href="#tnref1">↩︎</a>
-2. <span id="tn2"></span>ここでの「共感」はsympathyの訳で、感情を分かち合うことではなく、隣の領域がどう動き、どんな事情を抱えているかを感覚としてつかんでいることを指す。マーチン・ファウラーは、記事の公開から8日後にウンメシュ・ジョシと出たThoughtworks Technology Podcastの回「[Why the tech industry needs Expert Generalists](https://www.thoughtworks.com/insights/podcasts/technology-podcasts/why-tech-industry-expert-generalists)」（2025年7月10日、英語、約43分）で、境界を越えるものを扱うときは境界の向こう側を少しのぞき、何が起きているかの感覚をつかむよう勧め、それを関連領域への共感を育てることだと述べている。 <a href="#tnref2">↩︎</a>
+2. <span id="tn2"></span>マーチン・ファウラーは、記事の公開から8日後にウンメシュ・ジョシと出たThoughtworks Technology Podcastの回「[Why the tech industry needs Expert Generalists](https://www.thoughtworks.com/insights/podcasts/technology-podcasts/why-tech-industry-expert-generalists)」（2025年7月10日、英語、約43分）で、境界を越えるものを扱うときは境界の向こう側を少しのぞき、何が起きているかの感覚をつかむよう勧め、それを関連領域への共感を育てることだと述べている。 <a href="#tnref2">↩︎</a>
 3. <span id="tn3"></span>プログラマブル・ロジック・コントローラ（Programmable Logic Controller）。工場の機械や設備を制御する専用のコンピュータ。 <a href="#tnref3">↩︎</a>
 4. <span id="tn4"></span>マーチン・ファウラーは[訳注2](#tn2)のポッドキャストの終わりで、記事で挙げた6つの特性は、挙げうるすべてでも最良の6つでもおそらくなく、自分たちにとって筋の通った6つにすぎないとし、このスキルについての理解はまだ、ぼやけた絵に焦点を合わせようとしている段階だと述べている。 <a href="#tnref4">↩︎</a>
 5. <span id="tn5"></span>リンク先は、ドナルド・ライナーセン（Donald G. Reinertsen）の著書『The Principles of Product Development Flow: Second Generation Lean Product Development』（Celeritas Publishing、2009年）。2026年12月18日の時点で、訳者が調べた範囲では日本語版を確認できなかった。 <a href="#tnref5">↩︎</a>
